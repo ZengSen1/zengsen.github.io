@@ -1,0 +1,1260 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#102a2d" />
+    <title>曾森 Sen Zeng｜心脏多模态 AI 研究</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --deep: #102a2d;
+        --deepest: #0b2023;
+        --paper: #f2f4ec;
+        --ink: #153332;
+        --quiet: #48625e;
+        --accent: #d1f58c;
+        --ice: #b8d1c8;
+        --darkline: #375455;
+        --line: #becbc1;
+        --en: "Space Mono", "IBM Plex Mono", ui-monospace, monospace;
+        --sans: "Inter", "Noto Sans CJK SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        margin: 0;
+        font: 16px/1.7 var(--sans);
+        background: var(--paper);
+        color: var(--ink);
+        -webkit-font-smoothing: antialiased;
+      }
+      a {
+        color: inherit;
+        text-underline-offset: 0.25em;
+      }
+      a:focus-visible,
+      button:focus-visible,
+      summary:focus-visible {
+        outline: 3px solid #ef9f47;
+        outline-offset: 4px;
+      }
+      .wrap {
+        width: min(1256px, calc(100% - 112px));
+        margin: auto;
+      }
+      .mast,
+      .cover {
+        background: var(--deep);
+        color: #eff3e9;
+      }
+      .mast {
+        border-bottom: 1px solid var(--darkline);
+      }
+      .head {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        min-height: 76px;
+        gap: 20px;
+      }
+      .wordmark {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        text-decoration: none;
+        font:
+          600 17px/1 "Inter",
+          var(--sans);
+        letter-spacing: -0.035em;
+      }
+      .mark {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 2px;
+        width: 30px;
+        height: 30px;
+        background: var(--accent);
+        border-radius: 50%;
+        color: var(--deep);
+      }
+      .mark i {
+        display: block;
+        width: 2px;
+        border-radius: 2px;
+        background: currentColor;
+        height: 5px;
+      }
+      .mark i:nth-child(2) {
+        height: 9px;
+      }
+      .mark i:nth-child(3) {
+        height: 17px;
+      }
+      .mark i:nth-child(4) {
+        height: 11px;
+      }
+      .mark i:nth-child(5) {
+        height: 6px;
+      }
+      .nav {
+        display: flex;
+        gap: 32px;
+        align-items: center;
+        font-size: 13px;
+      }
+      .nav a {
+        text-decoration: none;
+        color: #d3e0d8;
+      }
+      .nav a:hover,
+      .head .wordmark:hover {
+        color: var(--accent);
+      }
+      .skip {
+        position: absolute;
+        top: -70px;
+        left: 12px;
+        padding: 9px 18px;
+        z-index: 4;
+        background: var(--accent);
+        color: var(--ink);
+      }
+      .skip:focus {
+        top: 8px;
+      }
+      .cover {
+        background: radial-gradient(ellipse at 80% 7%, #193a3a, transparent 57%), var(--deep);
+      }
+      .opening {
+        display: grid;
+        grid-template-columns: minmax(0, 0.79fr) minmax(0, 1.18fr);
+        gap: clamp(28px, 5vw, 90px);
+        align-items: center;
+        padding-block: clamp(55px, 6.5vw, 93px) clamp(53px, 5.2vw, 80px);
+      }
+      .intro {
+        min-width: 0;
+      }
+      .unit {
+        display: flex;
+        align-items: center;
+        gap: 9px;
+        color: var(--ice);
+        font-size: 13px;
+        letter-spacing: 0.035em;
+      }
+      .unit:before {
+        content: "";
+        width: 25px;
+        height: 2px;
+        background: var(--accent);
+      }
+      h1 {
+        margin: 20px 0 17px;
+        font-size: clamp(48px, 5.9vw, 92px);
+        font-weight: 500;
+        letter-spacing: -0.083em;
+        line-height: 0.98;
+      }
+      h1 span {
+        display: block;
+        font-size: 0.46em;
+        letter-spacing: 0.04em;
+        line-height: 1.3;
+        margin-bottom: 9px;
+        font-weight: 550;
+      }
+      .intro h2 {
+        font-size: clamp(18px, 1.6vw, 24px);
+        margin: 24px 0 8px;
+        letter-spacing: 0.02em;
+        font-weight: 550;
+        color: var(--accent);
+      }
+      .intro p {
+        line-height: 1.85;
+        font-size: clamp(14px, 1.05vw, 16px);
+        margin: 0;
+        max-width: 39em;
+        color: #c3d1cb;
+      }
+      .actions {
+        display: flex;
+        align-items: center;
+        gap: 23px;
+        flex-wrap: wrap;
+        margin-top: 29px;
+      }
+      .primary,
+      .external {
+        font-size: 13px;
+        font-weight: 600;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .primary {
+        background: var(--accent);
+        color: var(--deepest);
+        padding: 10px 20px;
+        border-radius: 3px;
+      }
+      .primary:hover {
+        background: #e3ffae;
+      }
+      .external {
+        border-bottom: 1px solid #8ba39b;
+      }
+      .external:hover {
+        color: var(--accent);
+      }
+      .arrow {
+        font-family: Arial, sans-serif;
+      }
+      .scope {
+        overflow: hidden;
+        border: 1px solid #58736b;
+        background: #102526;
+        border-radius: 9px;
+        box-shadow: 0 14px 45px #03131540;
+        min-width: 0;
+      }
+      .scope-head {
+        min-height: 47px;
+        border-bottom: 1px solid #37524c;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 8px 20px;
+        gap: 12px;
+      }
+      .scope-title {
+        color: #d4e1d9;
+        font-size: 13px;
+        font-weight: 550;
+      }
+      .scope-tag {
+        font: 10px var(--en);
+        color: #b6cec3;
+        letter-spacing: 0.09em;
+      }
+      .scope-plot {
+        position: relative;
+        height: clamp(235px, 19vw, 300px);
+        background-color: #0a2022;
+        background-image:
+          linear-gradient(#4e7a7022 1px, transparent 1px), linear-gradient(90deg, #4e7a7022 1px, transparent 1px),
+          linear-gradient(#4e7a702b 1px, transparent 1px), linear-gradient(90deg, #4e7a702b 1px, transparent 1px);
+        background-size:
+          16px 16px,
+          16px 16px,
+          80px 80px,
+          80px 80px;
+      }
+      .scope-plot canvas {
+        display: block;
+        width: 100%;
+        height: 100%;
+      }
+      .plot-head {
+        position: absolute;
+        left: 18px;
+        top: 13px;
+        color: #c9d9d1;
+        font: 10px/1.3 var(--en);
+        letter-spacing: 0.09em;
+      }
+      .scope-tabs {
+        display: flex;
+        gap: 5px;
+        padding: 12px 18px 0;
+        align-items: center;
+      }
+      .scope-tabs button {
+        font: 600 12px/1.2 var(--en);
+        background: transparent;
+        color: #bbcfc5;
+        border: 1px solid #496259;
+        border-radius: 3px;
+        min-width: 55px;
+        min-height: 32px;
+        padding: 6px 10px;
+        cursor: pointer;
+      }
+      .scope-tabs button:hover {
+        color: #efffe4;
+        border-color: #9eae86;
+      }
+      .scope-tabs button[aria-pressed="true"] {
+        background: var(--accent);
+        color: #193529;
+        border-color: var(--accent);
+      }
+      .scope-description {
+        min-height: 83px;
+        padding: 12px 18px 16px;
+        display: grid;
+        grid-template-columns: minmax(72px, auto) 1fr;
+        gap: 12px;
+        align-items: start;
+      }
+      .scope-description b {
+        font-size: 15px;
+        font-weight: 550;
+        line-height: 1.65;
+        color: #e4ebdf;
+      }
+      .scope-description p {
+        margin: 0;
+        font-size: 13px;
+        line-height: 1.8;
+        color: #c1d1c9;
+      }
+      .scope-note {
+        font-size: 11px;
+        color: #c2d2c8;
+      }
+      .scope-noscript {
+        margin: 0;
+        color: var(--ice);
+        padding: 4px 18px 14px;
+      }
+      .issue {
+        border-top: 1px solid var(--darkline);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        min-height: 47px;
+        color: #bed0c7;
+        font-size: 11px;
+      }
+      .issue span:last-child {
+        font: 10px var(--en);
+        letter-spacing: 0.045em;
+      }
+      .work-jump {
+        font-size: 12px;
+        text-decoration: none;
+        color: #d4e5d6;
+        white-space: nowrap;
+      }
+      .work-jump:hover {
+        text-decoration: underline;
+      }
+      .mainzone {
+        padding: 63px 0 13px;
+      }
+      .section {
+        scroll-margin: 22px;
+        padding: 0 0 63px;
+      }
+      .section-title {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 16px;
+        border-top: 2px solid var(--ink);
+        padding-top: 17px;
+        margin: 0 0 27px;
+      }
+      .section-title h2 {
+        font-size: clamp(26px, 3vw, 43px);
+        line-height: 1.3;
+        margin: 0;
+        letter-spacing: -0.055em;
+        font-weight: 580;
+      }
+      .section-title span {
+        font: 11px/1.5 var(--en);
+        letter-spacing: 0.09em;
+        color: var(--quiet);
+      }
+      .content {
+        line-height: 1.85;
+      }
+      .content p {
+        color: var(--quiet);
+        margin: 8px 0 14px;
+      }
+      .content h3 {
+        line-height: 1.5;
+      }
+      .content a {
+        color: #155d50;
+      }
+      .content a:hover {
+        color: #00705d;
+      }
+      .content ul,
+      .content ol {
+        padding-left: 1.4rem;
+      }
+      .content li {
+        margin-block: 8px;
+      }
+      .about-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 0.86fr) minmax(0, 1.14fr);
+        gap: clamp(28px, 6vw, 88px);
+      }
+      .about-grid h3 {
+        font-size: 20px;
+        font-weight: 600;
+      }
+      .foot {
+        background: var(--deep);
+        color: #d5e2d9;
+        padding-block: 32px;
+      }
+      .foot .wrap {
+        display: flex;
+        gap: 24px;
+        justify-content: space-between;
+        align-items: center;
+      }
+      .foot span {
+        font-size: 14px;
+      }
+      .foot a {
+        font-size: 13px;
+      }
+      @media (max-width: 960px) {
+        .wrap {
+          width: calc(100% - 64px);
+        }
+        .opening {
+          grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.1fr);
+          gap: 24px;
+        }
+        .nav {
+          gap: 22px;
+        }
+        .scope-description {
+          grid-template-columns: 1fr;
+          gap: 4px;
+          min-height: 102px;
+        }
+        .scope-tabs button {
+          min-width: 50px;
+        }
+        .about-grid {
+          grid-template-columns: 1fr;
+        }
+        .scope-plot {
+          height: 242px;
+        }
+      }
+      @media (max-width: 720px) {
+        .wrap {
+          width: calc(100% - 38px);
+        }
+        .head {
+          min-height: 60px;
+        }
+        .nav {
+          gap: 15px;
+          font-size: 12px;
+        }
+        .opening {
+          grid-template-columns: 1fr;
+          padding-block: 35px 26px;
+          gap: 28px;
+        }
+        .unit {
+          font-size: 12px;
+        }
+        h1 {
+          font-size: clamp(50px, 11vw, 74px);
+          margin: 18px 0 12px;
+        }
+        h1 span {
+          display: inline-block;
+          font-size: 0.54em;
+          margin: 0 12px 0 0;
+          vertical-align: 13%;
+          letter-spacing: 0;
+        }
+        .intro h2 {
+          margin-top: 17px;
+          font-size: 20px;
+        }
+        .intro p {
+          font-size: 14px;
+        }
+        .actions {
+          margin-top: 18px;
+        }
+        .scope-plot {
+          height: 205px;
+        }
+        .scope-head {
+          min-height: 39px;
+        }
+        .scope-description {
+          min-height: 77px;
+          grid-template-columns: auto 1fr;
+          padding: 10px 15px 13px;
+        }
+        .scope-tabs {
+          padding-inline: 15px;
+        }
+        .mainzone {
+          padding-top: 40px;
+        }
+        .section {
+          padding-bottom: 41px;
+        }
+        .section-title {
+          padding-top: 13px;
+          margin-bottom: 19px;
+        }
+        .issue {
+          min-height: 43px;
+        }
+        .issue span:last-child {
+          font-size: 9px;
+        }
+        .foot .wrap {
+          align-items: start;
+          flex-wrap: wrap;
+        }
+        .wordmark {
+          font-size: 15px;
+          gap: 7px;
+        }
+        .mark {
+          width: 25px;
+          height: 25px;
+        }
+        .scope-tabs button {
+          min-height: 35px;
+        }
+        .nav a {
+          white-space: nowrap;
+        }
+      }
+      @media (max-width: 420px) {
+        .head {
+          gap: 8px;
+        }
+        .nav {
+          gap: 12px;
+        }
+        .nav .menu-home {
+          display: none;
+        }
+        .scope-description {
+          display: block;
+          min-height: 91px;
+        }
+        .scope-description p {
+          margin-top: 3px;
+        }
+        .issue {
+          gap: 8px;
+        }
+        .issue span:last-child {
+          display: none;
+        }
+        .section-title span {
+          font-size: 9px;
+        }
+        .scope-tag {
+          font-size: 9px;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+      }
+      @media print {
+        .mast,
+        .actions,
+        .scope-tabs,
+        .foot,
+        .skip {
+          display: none;
+        }
+        .wrap {
+          width: 100%;
+        }
+        .opening {
+          display: block;
+          padding: 16px 0;
+        }
+        .cover,
+        .intro p,
+        .unit,
+        .intro h2 {
+          background: white;
+          color: #111;
+        }
+        .scope {
+          display: none;
+        }
+        .section {
+          break-inside: auto;
+        }
+        .section-title {
+          margin-top: 15px;
+        }
+        .mainzone {
+          padding: 0;
+        }
+      }
+      /* Shared publication and research content */
+      .topics {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        column-gap: 32px;
+        row-gap: 12px;
+      }
+      .topic {
+        padding-top: 7px;
+      }
+      .topic h3 {
+        font-size: clamp(18px, 1.6vw, 23px);
+        font-weight: 580;
+        letter-spacing: -0.045em;
+        margin: 0 0 10px;
+      }
+      .topic p,
+      .career-list,
+      .profile-bio,
+      .paper-desc {
+        font-size: 15px;
+      }
+      .topic-reference {
+        grid-column: 1/-1;
+        font-size: 13px;
+      }
+      .topic-reference a,
+      .paper-link,
+      .contact-links a {
+        text-decoration-thickness: 1px;
+      }
+      .paper-list {
+        border-bottom: 1px solid var(--line);
+      }
+      .paper-list article.paper {
+        padding: 23px 0 24px;
+        border-top: 1px solid var(--line);
+        display: grid;
+        grid-template-columns: minmax(160px, 0.54fr) minmax(0, 2fr);
+        column-gap: 30px;
+        align-items: start;
+      }
+      .paper .paper-meta {
+        grid-column: 1;
+        grid-row: 1 / span 5;
+        font-size: 12px;
+        color: var(--quiet);
+        margin: 3px 0;
+        line-height: 1.8;
+      }
+      .paper h3,
+      .paper-title,
+      .paper-desc,
+      .paper-link {
+        grid-column: 2;
+      }
+      .paper-list h3 {
+        font-size: 23px;
+        line-height: 1.22;
+        margin: 0;
+        font-weight: 600;
+        letter-spacing: -0.04em;
+      }
+      .content .paper-title {
+        font-family: var(--sans);
+        font-size: 15px;
+        line-height: 1.5;
+        color: var(--ink);
+        margin: 6px 0;
+      }
+      .content .paper-desc {
+        margin: 3px 0 6px;
+      }
+      .paper-link {
+        justify-self: start;
+        font-size: 13px;
+      }
+      .profile-bio p:first-child {
+        margin-top: 0;
+      }
+      .career h3 {
+        margin: 0 0 12px;
+      }
+      .career-list {
+        list-style: none;
+        padding: 0 !important;
+        margin: 0 0 17px;
+      }
+      .career-list li {
+        display: grid;
+        grid-template-columns: minmax(72px, 0.53fr) minmax(0, 1fr);
+        align-content: start;
+        gap: 0 12px;
+        border-top: 1px solid var(--line);
+        padding: 12px 0;
+        margin: 0;
+      }
+      .career-list time {
+        font: 12px/1.65 var(--en);
+        color: var(--quiet);
+        grid-row: 1 / span 2;
+      }
+      .career-list strong {
+        font-weight: 550;
+      }
+      .career-list span {
+        grid-column: 2;
+        color: var(--quiet);
+        font-size: 13px;
+      }
+      .career-extra {
+        border-block: 1px solid var(--line);
+        padding: 12px 0;
+      }
+      .career-extra summary {
+        cursor: pointer;
+        color: #155d50;
+      }
+      .career-extra ul {
+        font-size: 14px;
+      }
+      .contact-links {
+        display: inline-flex;
+        flex-wrap: wrap;
+        gap: 7px 22px;
+      }
+      .contact-links a {
+        font-weight: 550;
+        overflow-wrap: anywhere;
+      }
+      .contact-body {
+        overflow-wrap: anywhere;
+      }
+      @media (max-width: 780px) {
+        .topics {
+          grid-template-columns: 1fr;
+          gap: 0;
+        }
+        .topic {
+          border-bottom: 1px solid var(--line);
+          padding: 14px 0 4px;
+        }
+        .topic:first-child {
+          padding-top: 0;
+        }
+        .topic-reference {
+          margin-top: 13px !important;
+        }
+        .paper-list article.paper {
+          grid-template-columns: minmax(125px, 0.5fr) minmax(0, 1.6fr);
+          column-gap: 16px;
+        }
+      }
+      @media (max-width: 620px) {
+        .paper-list article.paper {
+          display: block;
+          padding: 17px 0 18px;
+        }
+        .paper .paper-meta {
+          display: block;
+          margin: 0 0 7px;
+        }
+        .paper-list h3 {
+          font-size: 21px;
+        }
+        .paper-link {
+          display: inline-block;
+        }
+        .career-list time {
+          font-size: 11px;
+        }
+        .contact-links {
+          gap: 8px 15px;
+        }
+      }
+    </style>
+    <style>
+      .research-rail {
+        background: #f9f9f3;
+        color: #23443d;
+        border-color: #d8dfd6;
+        --accent: #a74624;
+        border-bottom-width: 1px;
+        border-bottom-style: solid;
+        display: flex;
+        align-items: stretch;
+        justify-content: center;
+        gap: clamp(15px, 3vw, 42px);
+        height: 43px;
+        position: relative;
+        z-index: 6;
+        overflow: auto;
+        font-family: system-ui, "Noto Sans CJK SC", sans-serif;
+      }
+      .research-rail a {
+        display: flex;
+        align-items: center;
+        min-height: 39px;
+        white-space: nowrap;
+        font-weight: 500;
+        text-decoration: none;
+        font-size: 14px;
+        color: inherit;
+        border: 0;
+        border-bottom: 2px solid transparent;
+      }
+      .research-rail a[aria-current="page"],
+      .research-rail a:hover {
+        color: var(--accent);
+        border-bottom-color: currentColor;
+      }
+      .research-rail a[aria-current="page"] {
+        font-weight: 650;
+      }
+      html:lang(zh) .research-rail .rail-en,
+      html:lang(en) .research-rail .rail-zh {
+        display: none;
+      }
+      @media (max-width: 630px) {
+        .research-rail {
+          height: 41px;
+          gap: 0;
+          padding: 0 6px;
+          justify-content: space-around;
+        }
+        .research-rail a {
+          font-size: 12px;
+          padding: 0 3px;
+        }
+      }
+      @media (max-width: 420px) {
+        .research-rail a {
+          font-size: 11px;
+          padding: 0 2px;
+        }
+        .research-rail .optional {
+          display: none;
+        }
+      }
+    </style></head
+  ><body id="top"
+    ><div class="research-rail" role="navigation" aria-label="Sen Zeng · Research"
+      ><a href="index.html"><span class="rail-zh">学术主页</span><span class="rail-en">Profile</span></a
+      ><a href="daily.html"
+        ><span class="rail-zh">每日推荐</span><span class="rail-en">Daily<span class="optional"> papers</span></span></a
+      ><a href="library.html"><span class="rail-zh">研读备份</span><span class="rail-en">Library</span></a
+      ><a href="workshops.html"
+        ><span class="rail-zh">会议<span class="optional">与挑战赛</span></span
+        ><span class="rail-en">Workshops</span></a
+      ><a href="layouts.html" aria-current="page"><span class="rail-zh">三版主页</span><span class="rail-en">Layouts</span></a></div
+    ><a href="#research" class="skip">跳至研究内容</a>
+    <header class="mast"
+      ><div class="wrap head"
+        ><a class="wordmark" href="#top" aria-label="曾森，返回首页"
+          ><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>Sen Zeng</a
+        ><nav class="nav" aria-label="主要导航"
+          ><a href="#research">研究方向</a><a href="#papers">论文</a><a href="#career">经历</a><a href="#contact">联系</a></nav
+        ></div
+      ></header
+    >
+    <main
+      ><section class="cover" aria-labelledby="name"
+        ><div class="wrap opening">
+          <div class="intro"
+            ><div class="unit">香港大学 · 博士研究生</div><h1 id="name"><span>曾森</span>Sen Zeng</h1><h2>心脏多模态基础模型与世界模型</h2
+            ><p>我想知道，当心电、脉搏和影像在不同时间记录同一颗心脏，我们能从中学到什么，又能多早看见病程的变化？</p
+            ><div class="actions"
+              ><a class="primary" href="#research">我的研究 <span class="arrow" aria-hidden="true">↓</span></a
+              ><a class="external" href="https://scholar.google.com/citations?user=HS-VipYAAAAJ&amp;hl=zh-TW"
+                >Google Scholar <span class="arrow" aria-hidden="true">↗</span></a
+              ></div
+            ></div
+          >
+          <div class="scope" role="group" aria-label="心脏数据模态探索"
+            ><div class="scope-head"><span class="scope-title">心脏数据图谱</span><span class="scope-note">模态示意图</span></div
+            ><div class="scope-plot"
+              ><canvas id="plot" role="img" aria-label="心电图示意波形"></canvas><span class="plot-head" id="plot-label">ELECTROCARDIOGRAM</span></div
+            >
+            <div class="scope-tabs" role="group" aria-label="选择心脏数据模态"
+              ><button type="button" aria-pressed="true" data-mode="ECG">ECG</button
+              ><button type="button" aria-pressed="false" data-mode="PPG">PPG</button
+              ><button type="button" aria-pressed="false" data-mode="CMR">CMR</button
+              ><button type="button" aria-pressed="false" data-mode="CTA">CTA</button></div
+            ><div class="scope-description" aria-live="polite" aria-atomic="true"
+              ><b id="plot-name">心电图</b><p id="plot-desc">记录心脏电活动。P 波、QRS 波群和 T 波呈现一次心动周期中的电变化。</p></div
+            ><noscript><p class="scope-noscript">启用 JavaScript 可切换查看 ECG、PPG、CMR 和 CTA 的示意图。</p></noscript></div
+          > </div
+        ><div class="wrap issue"><span>近期工作　心脏磁共振分割与量化</span><a class="work-jump" href="#papers">浏览研究成果 ↓</a></div></section
+      >
+      <div class="wrap mainzone"
+        ><section class="section" id="research"
+          ><div class="section-title"><h2>研究方向</h2><span>RESEARCH</span></div
+          ><div class="content research-body"
+            ><div class="topics"
+              ><article class="topic"
+                ><h3>心脏多模态基础模型</h3
+                ><p
+                  >如何把心电图（ECG）的电活动、光电容积脉搏波（PPG）的外周血容量变化，与心脏磁共振（CMR）和 CT
+                  血管成像（CTA）的结构信息联系起来？我希望研究跨模态预训练，以及模态缺失时仍可使用的心脏表征。</p
+                ></article
+              ><article class="topic"
+                ><h3>心脏世界模型</h3
+                ><p
+                  >临床随访有间隔，穿戴设备却能连续记录信号。我希望利用这些时间尺度不同的观测预测疾病轨迹，探索不同干预下的可能进展，并量化预测的不确定性。</p
+                ></article
+              ><article class="topic"
+                ><h3>个体化心脏数字孪生</h3
+                ><p
+                  >我的长期目标是让个体模型随新检查和随访持续更新。以心力衰竭为例，我希望检验同一位患者的信号与影像变化，能否改善对后续心功能的预测。</p
+                ></article
+              ><p class="topic-reference"
+                >相关研讨会　<a class="" href="https://med-wm.github.io/aaai27-mwm/">AAAI-27 Workshop on Medical World Models ↗</a></p
+              ></div
+            ></div
+          ></section
+        >
+        <section class="section" id="papers"
+          ><div class="section-title"><h2>论文与项目</h2><span>PUBLICATIONS</span></div
+          ><div class="content papers-body"
+            ><div class="paper-list">
+              <article class="paper"
+                ><p class="paper-meta">2026 · arXiv 预印本 · 第一作者</p><h3>TokenSeg</h3
+                ><p class="paper-title" lang="en">TokenSeg: Efficient 3D Medical Image Segmentation via Hierarchical Visual Token Compression</p
+                ><p class="paper-desc"
+                  >三维影像分割需要多少视觉 token？我们以层次化压缩保留边界信息，在乳腺 DCE-MRI
+                  上研究精度与显存开销的权衡，并在心脏和脑部数据上检验泛化能力。</p
+                ><a class="paper-link" href="https://arxiv.org/abs/2601.04519">阅读预印本 ↗</a></article
+              >
+
+              <article class="paper"
+                ><p class="paper-meta">2025 · IEEE BIBM · 第一作者</p><h3>EDSAN</h3
+                ><p class="paper-title" lang="en"
+                  >Enhancing Dual-Stream Attention Network: A Novel Multimodal Fusion Approach for Cognitive Assessment in Cerebral Small Vessel
+                  Disease</p
+                ><p class="paper-desc">融合 T1 加权 MRI 与扩散张量成像，研究脑小血管病患者的认知状态。双流注意力让两类影像在特征层面交换信息。</p
+                ><a class="paper-link" href="https://doi.org/10.1109/BIBM66473.2025.11356140">阅读论文 ↗</a></article
+              >
+              <article class="paper"
+                ><p class="paper-meta">2025 · IEEE BIBM · 合作作者</p><h3>TGS-LGP</h3
+                ><p class="paper-title" lang="en">TGS-LGP: Text-Guided Medical Image Segmentation Via Local-Global Perception</p
+                ><p class="paper-desc">探索如何用文本引导医学图像分割，同时利用局部细节与全局上下文。</p
+                ><a class="paper-link" href="https://doi.org/10.1109/BIBM66473.2025.11356126">阅读论文 ↗</a></article
+              >
+              <article class="paper"
+                ><p class="paper-meta">2024 · MICCAI · 合作作者</p><h3>Perspective⁺ Unet</h3
+                ><p class="paper-title" lang="en"
+                  >Perspective⁺ Unet: Enhancing Segmentation with Bi-Path Fusion and Efficient Non-Local Attention for Superior Receptive Fields</p
+                ><p class="paper-desc">使用双路径编码和高效非局部注意力，在多器官与心脏影像分割中兼顾精细轮廓和远距离空间关系。</p
+                ><a class="paper-link" href="https://doi.org/10.1007/978-3-031-72114-4_48">阅读论文 ↗</a></article
+              >
+              <article class="paper"
+                ><p class="paper-meta">2022 · arXiv 预印本 · 合作作者</p><h3>眼科神经符号学习</h3
+                ><p class="paper-title" lang="en">Neuro-symbolic Learning: Principles and Applications in Ophthalmology</p
+                ><p class="paper-desc">从眼科应用出发，探讨神经网络的学习能力与符号知识、逻辑推理之间的结合。</p
+                ><a class="paper-link" href="https://arxiv.org/abs/2208.00374">阅读预印本 ↗</a></article
+              ></div
+            ></div
+          ></section
+        >
+        <section class="section" id="career"
+          ><div class="section-title"><h2>个人经历</h2><span>BACKGROUND</span></div
+          ><div class="about-grid"
+            ><div class="content bio-body"
+              ><div class="profile-bio"
+                ><p
+                  >我在香港大学攻读医疗多模态 AI 方向博士，导师是香港大学李嘉诚医学院心脏科临床教授<a
+                    class=""
+                    href="https://medic.hku.hk/en/Staff/University-Academic-Staff/Prof-YIU-Kai-Hang/Prof-YIU-Kai-Hang-Profile"
+                    >姚启恒（Kai-Hang Yiu）</a
+                  >。此前，我在清华大学获得生物医学工程硕士学位。</p
+                ><p
+                  >导师团队以心脏成像与临床大数据研究冠心病、心力衰竭和瓣膜病，也关注非接触式心血管监测与医疗 AI
+                  的临床应用。我希望在这样的临床背景下研究心脏状态的变化，也欢迎其他器官系统的影像、生理信号与临床数据分析合作。</p
+                ></div
+              ></div
+            ><div class="content career-body"
+              ><div class="career"
+                ><h3>教育背景</h3
+                ><ul class="career-list"
+                  ><li><time>2026.09 至今</time><strong>香港大学</strong><span>博士研究生 · 医疗多模态 AI</span></li
+                  ><li><time>2022.08–2025.07</time><strong>清华大学</strong><span>硕士 · 生物医学工程</span></li
+                  ><li><time>2020 夏</time><strong>北京大学</strong><span>计算机科学访学</span></li
+                  ><li><time>2014–2018</time><strong>西北农林科技大学</strong><span>工学学士</span></li></ul
+                ><details class="career-extra"
+                  ><summary>研究与产业经历</summary
+                  ><ul class="career-list"
+                    ><li
+                      ><time>2026.04–07</time><strong>华声医疗科技 · 图像算法工程师</strong
+                      ><span>乳腺超声病灶分割与医师核验流程，多模态良恶性分类方案。</span></li
+                    ><li
+                      ><time>2026.01–03</time><strong>字节跳动 · 科研 Agent 与大模型评测</strong
+                      ><span>将论文研究问题转化为可执行任务，搭建自动评分与结果追溯流程。</span></li
+                    ><li
+                      ><time>2025.09–12</time><strong>香港大学 · 科研助理</strong
+                      ><span>在电子工程系和李嘉诚医学院的医学成像与信号处理实验室，搭建同步 EEG–fMRI 预处理与特征提取流程。</span></li
+                    ><li
+                      ><time>2023–2025</time><strong>浙江大学丽水医院与杭州电子科技大学丽水研究院 · 研究实习</strong
+                      ><span>与临床医师合作构建脑小血管病和乳腺 DCE-MRI 数据集，开展多模态建模及验证。</span></li
+                    ></ul
+                  ></details
+                ><details class="career-extra"
+                  ><summary>学术服务与研究之外</summary><p>会议审稿包括 ISBI 2026、ICME 2026、ICASSP 2027 和 IJCNN 2027。</p
+                  ><p
+                    >我也热爱赛艇与摄影。作为清华赛艇队队员，我参加了 2024 年深圳 X9 赛艇联赛并随队获年度积分总冠军。2023
+                    年成为视觉中国签约摄影师。</p
+                  ></details
+                ></div
+              ></div
+            ></div
+          ></section
+        >
+        <section class="section" id="contact"
+          ><div class="section-title"><h2>联系与合作</h2><span>CONTACT</span></div
+          ><div class="content contact-body"
+            ><span class="contact-links"
+              ><a class="" href="https://scholar.google.com/citations?user=HS-VipYAAAAJ&amp;hl=zh-TW">Google Scholar ↗</a
+              ><a class="" href="mailto:zengsen26@connect.hku.hk">港大邮箱 ↗</a></span
+            ></div
+          ></section
+        ></div
+      ></main
+    >
+    <footer class="foot"
+      ><div class="wrap"><span>曾森 · Sen Zeng</span><a href="#top">回到顶部 ↑</a></div></footer
+    >
+    <script>
+      (() => {
+        const canvas = document.getElementById("plot");
+        const ctx = canvas.getContext("2d");
+        const modes = {
+          ECG: ["ELECTROCARDIOGRAM", "心电图", "记录心脏电活动。P 波、QRS 波群和 T 波呈现一次心动周期中的电变化。"],
+          PPG: ["PHOTOPLETHYSMOGRAM", "光电容积脉搏波", "光学传感器记录外周组织的血容量变化。脉搏波形可与心电信号互补。"],
+          CMR: ["CARDIAC MAGNETIC RESONANCE", "心脏磁共振", "短轴电影序列记录心室的形态与收缩；延迟钆增强序列用于观察心肌瘢痕。"],
+          CTA: ["CORONARY CT ANGIOGRAPHY", "冠状动脉 CTA", "冠脉 CT 血管成像描绘冠状动脉的管腔及分支，提供心肌供血相关的解剖信息。"],
+        };
+        const lime = "#d3f895",
+          mint = "#82c9b1",
+          text = "#b2cdc6";
+        let mode = "ECG";
+        function line(points, color, weight = 1) {
+          ctx.beginPath();
+          points.forEach(([x, y], i) => (i ? ctx.lineTo(x, y) : ctx.moveTo(x, y)));
+          ctx.strokeStyle = color;
+          ctx.lineWidth = weight;
+          ctx.lineJoin = "round";
+          ctx.lineCap = "round";
+          ctx.stroke();
+        }
+        function label(value, x, y, align = "left", color = text) {
+          ctx.font = "10px ui-monospace,monospace";
+          ctx.fillStyle = color;
+          ctx.textAlign = align;
+          ctx.fillText(value, x, y);
+        }
+        function wave(t) {
+          const phase = t - Math.floor(t);
+          const gaussian = (location, spread) => Math.exp(-0.5 * Math.pow((phase - location) / spread, 2));
+          if (mode === "ECG")
+            return (
+              0.12 * gaussian(0.17, 0.038) -
+              0.15 * gaussian(0.352, 0.013) +
+              1.02 * gaussian(0.391, 0.012) -
+              0.31 * gaussian(0.425, 0.019) +
+              0.23 * gaussian(0.696, 0.063)
+            );
+          const rise = 1 / (1 + Math.exp(-(phase - 0.16) * 38));
+          const fall = Math.exp(-Math.max(0, phase - 0.23) * 4.7);
+          return 0.96 * rise * fall - 0.15 * gaussian(0.48, 0.023) + 0.1 * gaussian(0.55, 0.035);
+        }
+        function traces(w, h) {
+          const x0 = 0,
+            x1 = w,
+            baseline = h * 0.68,
+            amp = h * 0.43;
+          const cycles = w > 420 ? 3.28 : 2.35,
+            offset = 0.04,
+            points = [];
+          for (let x = x0; x <= x1; x += 0.6) {
+            const t = offset + (x / w) * cycles;
+            points.push([x, baseline - amp * wave(t)]);
+          }
+          const traceColor = mode === "ECG" ? lime : mint;
+          ctx.save();
+          ctx.shadowColor = traceColor;
+          ctx.shadowBlur = 7;
+          line(points, traceColor, 1.9);
+          ctx.restore();
+          line(points, traceColor, 1.7);
+          const landmarks =
+            mode === "ECG"
+              ? [
+                  [0.17, "P"],
+                  [0.391, "QRS"],
+                  [0.696, "T"],
+                ]
+              : [
+                  [0.23, "收缩峰"],
+                  [0.48, "重搏切迹"],
+                ];
+          landmarks.forEach(([phase, mark]) => {
+            const beat = 1 + phase;
+            const x = ((beat - offset) * w) / cycles,
+              y = baseline - amp * wave(beat);
+            const ly = Math.max(38, y - 17);
+            line(
+              [
+                [x, ly + 4],
+                [x, y - 3],
+              ],
+              "#91b4a7",
+              0.7
+            );
+            label(mark, x, ly, "center", "#c0d4c9");
+          });
+          line(
+            [
+              [w - 72, h - 20],
+              [w - 22, h - 20],
+              [w - 26, h - 23],
+            ],
+            "#6c9a90",
+            1
+          );
+          label("时间", w - 82, h - 17, "right", "#9abbb2");
+        }
+        function anatomy(w, h) {
+          const scale = Math.min(w / 480, h / 215),
+            x = w * 0.49,
+            y = h * 0.54;
+          ctx.save();
+          ctx.translate(x, y);
+          ctx.scale(scale, scale);
+          if (mode === "CMR") {
+            const ring = ctx.createRadialGradient(9, 0, 10, 9, 0, 79);
+            ring.addColorStop(0, "#192e30");
+            ring.addColorStop(0.45, "#2e5854");
+            ring.addColorStop(0.85, "#6b9d87");
+            ring.addColorStop(1, "#203c3c");
+            ctx.save();
+            ctx.rotate(-0.18);
+            ctx.beginPath();
+            ctx.ellipse(4, 5, 63, 56, 0, 0, Math.PI * 2);
+            ctx.fillStyle = ring;
+            ctx.fill();
+            ctx.strokeStyle = mint;
+            ctx.lineWidth = 1.4;
+            ctx.stroke();
+            ctx.beginPath();
+            ctx.ellipse(6, 5, 39, 33, 0, 0, Math.PI * 2);
+            ctx.fillStyle = "#10282a";
+            ctx.fill();
+            ctx.strokeStyle = lime;
+            ctx.stroke();
+            ctx.beginPath();
+            ctx.moveTo(-28, -49);
+            ctx.bezierCurveTo(-77, -66, -109, -34, -100, 1);
+            ctx.bezierCurveTo(-97, 21, -81, 38, -57, 39);
+            ctx.bezierCurveTo(-72, 9, -67, -29, -28, -49);
+            ctx.closePath();
+            ctx.fillStyle = "#284948";
+            ctx.fill();
+            ctx.strokeStyle = mint;
+            ctx.stroke();
+            ctx.restore();
+            line(
+              [
+                [23, 7],
+                [83, -19],
+                [110, -19],
+              ],
+              "#82b9a4",
+              1
+            );
+            label("左心室", 112, -16);
+            line(
+              [
+                [-79, -9],
+                [-110, -30],
+                [-119, -30],
+              ],
+              "#82b9a4",
+              1
+            );
+            label("右心室", -123, -27, "right");
+          } else {
+            const tree = [
+              ["M -22 -62 C -43 -60 -49 -45 -51 -30 C -54 2 -62 21 -48 52 C -41 66 -35 76 -24 84", 6],
+              ["M -49 -32 C -79 -23 -87 -6 -96 18", 3],
+              ["M -53 -4 C -39 9 -40 27 -30 45", 3],
+              ["M -49 47 C -65 57 -71 70 -72 76", 2],
+              ["M 9 -65 C 22 -64 35 -55 41 -44", 7],
+              ["M 41 -44 C 48 -25 47 -8 35 18 C 22 42 26 61 19 78", 5.3],
+              ["M 43 -30 C 63 -23 77 -12 88 8", 3],
+              ["M 43 -1 C 63 10 68 22 75 34", 2.8],
+              ["M 32 24 C 49 37 48 56 56 66", 2.3],
+              ["M 41 -44 C 65 -44 82 -37 94 -24 C 107 -9 110 2 118 16", 4.7],
+              ["M 80 -36 C 89 -51 104 -53 110 -54", 2],
+              ["M -79 -16 C -95 -21 -106 -18 -117 -12", 1.8],
+            ];
+            ctx.lineCap = "round";
+            ctx.lineJoin = "round";
+            tree.forEach(([path, width], i) => {
+              const p = new Path2D(path);
+              ctx.strokeStyle = i === 0 || i === 4 || i === 5 ? lime : mint;
+              ctx.lineWidth = width;
+              ctx.stroke(p);
+            });
+            line(
+              [
+                [52, 13],
+                [86, 48],
+                [111, 48],
+              ],
+              "#80aaa1"
+            );
+            label("冠脉分支", 114, 51);
+          }
+          ctx.restore();
+        }
+        function draw() {
+          if (!ctx) return;
+          const rect = canvas.getBoundingClientRect();
+          if (!rect.width || !rect.height) return;
+          const dpr = Math.min(window.devicePixelRatio || 1, 2.5);
+          canvas.width = Math.round(rect.width * dpr);
+          canvas.height = Math.round(rect.height * dpr);
+          ctx.scale(dpr, dpr);
+          if (mode === "ECG" || mode === "PPG") traces(rect.width, rect.height);
+          else anatomy(rect.width, rect.height);
+        }
+        function choose(next) {
+          mode = next;
+          const [en, title, description] = modes[mode];
+          document.getElementById("plot-label").textContent = en;
+          document.getElementById("plot-name").textContent = title;
+          document.getElementById("plot-desc").textContent = description;
+          canvas.setAttribute("aria-label", title + "示意图。" + description);
+          document.querySelectorAll("[data-mode]").forEach((btn) => btn.setAttribute("aria-pressed", String(btn.dataset.mode === mode)));
+          draw();
+        }
+        document.querySelectorAll("[data-mode]").forEach((btn) => btn.addEventListener("click", () => choose(btn.dataset.mode)));
+        if ("ResizeObserver" in window) new ResizeObserver(draw).observe(canvas);
+        else window.addEventListener("resize", draw);
+        draw();
+      })();
+    </script>
+  </body></html
+>

@@ -1,0 +1,864 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f8f7f2" />
+    <meta name="description" content="曾森 Sen Zeng 的学术主页。研究涉及心脏多模态基础模型、医学世界模型、数字孪生与医学影像分析。" />
+    <title>曾森 Sen Zeng · 学术主页</title>
+    <style>
+      :root {
+        --paper: #f8f7f2;
+        --ink: #18252f;
+        --quiet: #45535c;
+        --blue: #164c9a;
+        --blue-dark: #123b73;
+        --rule: #b9c0bc;
+        --serif: "Baskervville", "STIX Two Text", Georgia, "Noto Serif CJK SC", "Songti SC", "SimSun", serif;
+        --sans: "DM Sans", "Inter", "Noto Sans CJK SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+        --mono: "IBM Plex Mono", "Courier New", monospace;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 28px;
+      }
+      body {
+        margin: 0;
+        color: var(--ink);
+        background: var(--paper);
+        font-family: var(--sans);
+        font-size: 16px;
+        line-height: 1.78;
+      }
+      h1,
+      h2,
+      h3,
+      p,
+      ul,
+      ol,
+      figure {
+        margin: 0;
+      }
+      a {
+        color: var(--blue);
+        text-underline-offset: 0.22em;
+        text-decoration-thickness: 1px;
+      }
+      a:hover {
+        color: var(--blue-dark);
+      }
+      a:focus-visible,
+      button:focus-visible,
+      summary:focus-visible {
+        outline: 2px solid var(--blue);
+        outline-offset: 4px;
+      }
+      img {
+        display: block;
+        max-width: 100%;
+      }
+      .ink-page {
+        width: min(1180px, calc(100% - 112px));
+        margin: 0 auto;
+      }
+      .skip {
+        display: block;
+        position: absolute;
+        left: 10px;
+        top: -100px;
+        padding: 7px 18px;
+        color: white;
+        background: var(--blue);
+        z-index: 5;
+      }
+      .skip:focus {
+        top: 8px;
+      }
+      .mast {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 25px;
+        min-height: 84px;
+        border-bottom: 1px solid var(--ink);
+      }
+      .signature {
+        display: inline-flex;
+        align-items: center;
+        gap: 13px;
+        color: var(--ink);
+        text-decoration: none;
+      }
+      .seal {
+        width: 40px;
+        height: 40px;
+        color: #fff;
+        background: var(--blue);
+        display: grid;
+        place-items: center;
+        padding-right: 2px;
+        font: italic 23px/1 var(--serif);
+        letter-spacing: -0.11em;
+      }
+      .mast-title {
+        font-family: var(--serif);
+        font-size: 20px;
+      }
+      .mast nav {
+        display: flex;
+        gap: 26px;
+        flex-wrap: wrap;
+      }
+      .mast nav a {
+        color: var(--quiet);
+        font-size: 14px;
+        text-decoration: none;
+      }
+      .mast nav a:hover,
+      .mast nav a:focus-visible {
+        color: var(--blue);
+        text-decoration: underline;
+      }
+      .hero {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) 244px;
+        gap: clamp(36px, 6vw, 110px);
+        align-items: center;
+        padding: clamp(42px, 5.5vw, 76px) 0 clamp(44px, 5.2vw, 74px);
+      }
+      .affiliation {
+        color: var(--blue);
+        font-size: 13px;
+        font-weight: 650;
+        letter-spacing: 0.075em;
+        margin-bottom: 17px;
+      }
+      .hero h1 {
+        display: flex;
+        align-items: baseline;
+        flex-wrap: wrap;
+        column-gap: 22px;
+        line-height: 1;
+        font-family: var(--serif);
+        font-weight: 400;
+      }
+      .name-en {
+        font-size: clamp(65px, 7.3vw, 106px);
+        letter-spacing: -0.067em;
+      }
+      .name-zh {
+        font-size: clamp(27px, 2.7vw, 40px);
+        letter-spacing: 0.04em;
+        white-space: nowrap;
+      }
+      .discipline {
+        font-family: var(--serif);
+        font-weight: 600;
+        font-size: clamp(20px, 2.25vw, 31px);
+        line-height: 1.55;
+        margin: 18px 0 12px;
+      }
+      .intro {
+        max-width: 680px;
+        font-size: 16px;
+        line-height: 1.95;
+        color: var(--quiet);
+        text-wrap: pretty;
+      }
+      .hero-links {
+        display: flex;
+        flex-wrap: wrap;
+        column-gap: 24px;
+        row-gap: 8px;
+        margin-top: 20px;
+      }
+      .hero-links a,
+      .resource {
+        font-weight: 650;
+        font-size: 14px;
+      }
+      .portrait-frame {
+        position: relative;
+        justify-self: center;
+        width: 190px;
+        padding: 10px;
+        border: 1px solid #a7b4c1;
+        background: #fff;
+        transform: rotate(2deg);
+        box-shadow: 7px 9px 0 #dce4e9;
+      }
+      .portrait-frame:before {
+        content: "";
+        position: absolute;
+        inset: -12px 15px 14px -13px;
+        z-index: -1;
+        background: repeating-linear-gradient(135deg, #b3c8d2 0 1px, transparent 1px 5px);
+      }
+      .portrait-frame img {
+        width: 100%;
+        aspect-ratio: 158/189;
+        object-fit: cover;
+        border: 1px solid #dde1df;
+      }
+      .paper-section {
+        border-top: 4px double var(--ink);
+      }
+      .reading-section {
+        display: grid;
+        grid-template-columns: clamp(168px, 18vw, 234px) minmax(0, 1fr);
+        gap: clamp(26px, 3.5vw, 66px);
+        padding: 40px 0 54px;
+      }
+      .section-side {
+        align-self: start;
+        position: sticky;
+        top: 24px;
+      }
+      .section-side h2 {
+        font-family: var(--serif);
+        font-size: clamp(25px, 2.1vw, 32px);
+        font-weight: 600;
+        line-height: 1.4;
+      }
+      .section-side .en {
+        margin-top: 6px;
+        font: italic 18px/1.35 var(--serif);
+        color: var(--quiet);
+      }
+      .reading-section + .reading-section {
+        border-top: 1px solid var(--rule);
+      }
+      .section-body {
+        min-width: 0;
+      }
+      .section-body :is(p, li, summary) {
+        overflow-wrap: anywhere;
+      }
+      .section-body h3 {
+        line-height: 1.5;
+        text-wrap: pretty;
+      }
+      .side-res {
+        display: inline-block;
+        font-size: 13px;
+        margin-top: 20px;
+      }
+      .career-body h3,
+      .bio-block h3,
+      .topic-list h3 {
+        color: var(--ink);
+      }
+      footer {
+        padding: 25px 0 35px;
+        border-top: 3px double var(--ink);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 18px;
+        color: var(--quiet);
+        font-size: 13px;
+      }
+      .footer-sig {
+        font: italic 19px/1.4 var(--serif);
+        color: var(--ink);
+      }
+      @media (max-width: 900px) {
+        .ink-page {
+          width: calc(100% - 64px);
+        }
+        .hero {
+          grid-template-columns: minmax(0, 1fr) 175px;
+          gap: 28px;
+        }
+        .portrait-frame {
+          width: 155px;
+          padding: 7px;
+        }
+        .reading-section {
+          grid-template-columns: 145px minmax(0, 1fr);
+          gap: 35px;
+        }
+      }
+      @media (max-width: 680px) {
+        .ink-page {
+          width: calc(100% - 38px);
+        }
+        .mast {
+          min-height: 68px;
+          gap: 12px;
+        }
+        .mast nav {
+          gap: 13px;
+        }
+        .mast nav a {
+          font-size: 13px;
+        }
+        .seal {
+          width: 32px;
+          height: 32px;
+          font-size: 20px;
+        }
+        .signature {
+          gap: 8px;
+        }
+        .mast-title {
+          display: none;
+        }
+        .hero {
+          position: relative;
+          display: block;
+          padding: 37px 0 33px;
+        }
+        .hero-text {
+          position: relative;
+        }
+        .affiliation {
+          font-size: 12px;
+          margin-bottom: 12px;
+          padding-right: 72px;
+          line-height: 1.55;
+        }
+        .hero h1 {
+          column-gap: 10px;
+          row-gap: 5px;
+          margin-right: 90px;
+        }
+        .name-en {
+          font-size: clamp(45px, 10vw, 65px);
+        }
+        .name-zh {
+          font-size: 21px;
+        }
+        .discipline {
+          font-size: 21px;
+          margin-top: 22px;
+        }
+        .intro {
+          font-size: 15px;
+        }
+        .portrait-frame {
+          position: absolute;
+          width: 73px;
+          right: 5px;
+          top: 32px;
+          padding: 4px;
+          box-shadow: 3px 4px 0 #dce4e9;
+        }
+        .portrait-frame:before {
+          inset: -5px 6px 6px -5px;
+        }
+        .hero-links {
+          margin-top: 14px;
+        }
+        .reading-section {
+          display: block;
+          padding: 28px 0 34px;
+        }
+        .section-side {
+          position: static;
+          display: flex;
+          align-items: baseline;
+          flex-wrap: wrap;
+          gap: 0 14px;
+          padding-bottom: 18px;
+        }
+        .section-side .en {
+          font-size: 17px;
+        }
+        .side-res {
+          margin: 0 0 0 auto;
+          font-size: 12px;
+        }
+        footer {
+          font-size: 12px;
+          padding-bottom: 25px;
+        }
+      }
+      @media (max-width: 370px) {
+        .hero h1 {
+          flex-direction: column;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+      }
+
+      .paper-list .paper {
+        padding: 24px 0 26px;
+        border-top: 1px solid var(--rule);
+      }
+      .paper-list .paper:first-child {
+        border-top: 0;
+        padding-top: 0;
+      }
+      .paper-list h3 {
+        font-family: var(--serif);
+        font-weight: 500;
+        font-size: clamp(25px, 3vw, 39px);
+        line-height: 1.15;
+        margin: 7px 0;
+        letter-spacing: -0.028em;
+        overflow-wrap: anywhere;
+      }
+      .paper-meta {
+        font: 600 13px/1.6 var(--sans);
+        color: var(--blue);
+      }
+      .paper-title {
+        color: #293741;
+        font: 500 clamp(17px, 1.55vw, 22px)/1.45 var(--serif);
+      }
+      .paper-desc {
+        margin-top: 9px;
+        color: var(--quiet);
+        font-size: 15px;
+      }
+      .paper-link {
+        display: inline-block;
+        font-size: 14px;
+        margin-top: 10px;
+      }
+      .paper-search {
+        margin-top: 28px;
+        max-width: 185px;
+      }
+      .paper-search label {
+        font-size: 13px;
+        font-weight: 600;
+        color: var(--quiet);
+        display: block;
+      }
+      .paper-search input {
+        font: 14px/1.5 var(--sans);
+        width: 100%;
+        color: var(--ink);
+        background: transparent;
+        border: 0;
+        border-bottom: 1px solid #8496a1;
+        padding: 8px 0;
+        border-radius: 0;
+      }
+      .paper-search input:focus-visible {
+        outline: 2px solid var(--blue);
+        outline-offset: 3px;
+      }
+      .paper-search input::placeholder {
+        color: #5d6870;
+      }
+      #paper-count {
+        min-height: 1.8em;
+        display: block;
+        font-size: 12px;
+        margin-top: 5px;
+        color: var(--quiet);
+      }
+      .topic {
+        border-top: 1px solid var(--rule);
+        padding: 18px 0;
+      }
+      .topic:first-child {
+        border-top: 0;
+        padding-top: 0;
+      }
+      .topic h3,
+      .career h3 {
+        margin-bottom: 6px;
+        font: 600 22px/1.6 var(--serif);
+      }
+      .topic p,
+      .profile-bio p {
+        color: var(--quiet);
+      }
+      .topic-reference {
+        margin: 9px 0 0;
+        font-size: 14px;
+      }
+      .profile-bio {
+        border-left: 2px solid var(--blue);
+        padding-left: 20px;
+        margin-bottom: 26px;
+      }
+      .profile-bio p + p {
+        margin-top: 9px;
+      }
+      .career h3 {
+        margin: 18px 0 9px;
+      }
+      .career-list {
+        list-style: none;
+        padding: 0;
+      }
+      .career-list li {
+        display: grid;
+        grid-template-columns: minmax(110px, 25%) minmax(0, 1fr);
+        column-gap: 14px;
+        padding: 11px 0;
+        border-top: 1px solid var(--rule);
+      }
+      .career-list li time {
+        font: 14px/1.75 var(--mono);
+        color: var(--blue);
+      }
+      .career-list li strong,
+      .career-list li span {
+        grid-column: 2;
+      }
+      .career-list li span {
+        font-size: 14px;
+        color: var(--quiet);
+      }
+      .career-extra {
+        margin-top: 12px;
+      }
+      .career-extra summary {
+        cursor: pointer;
+        font-weight: 600;
+        color: var(--blue);
+      }
+      .career-extra p,
+      .career-extra ul {
+        margin-top: 8px;
+        color: var(--quiet);
+      }
+      .contact-links span.contact-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px 25px;
+        align-items: center;
+      }
+      [hidden] {
+        display: none !important;
+      }
+      @media (max-width: 680px) {
+        .paper-search {
+          display: grid;
+          grid-template-columns: auto minmax(0, 1fr) auto;
+          align-items: center;
+          gap: 12px;
+          margin-top: 12px;
+          width: 100%;
+          max-width: none;
+        }
+        .paper-search input {
+          max-width: 275px;
+        }
+        #paper-count {
+          margin: 0;
+          min-height: 0;
+        }
+        .paper-list .paper {
+          padding: 18px 0 20px;
+        }
+        .career-list li {
+          grid-template-columns: 102px minmax(0, 1fr);
+          gap: 0 12px;
+        }
+        .career-list li time {
+          font-size: 12px;
+        }
+      }
+      @media print {
+        .mast nav,
+        .hero-links,
+        .skip,
+        .paper-search,
+        footer a {
+          display: none !important;
+        }
+        .ink-page {
+          width: 100%;
+        }
+        .hero {
+          padding: 22px 0;
+        }
+        .reading-section {
+          display: block;
+          padding: 18px 0;
+        }
+        .section-side {
+          position: static;
+          margin-bottom: 12px;
+        }
+        .paper {
+          break-inside: avoid;
+        }
+      }
+    </style>
+    <style>
+      .research-rail {
+        background: #f9f9f3;
+        color: #23443d;
+        border-color: #d8dfd6;
+        --accent: #a74624;
+        border-bottom-width: 1px;
+        border-bottom-style: solid;
+        display: flex;
+        align-items: stretch;
+        justify-content: center;
+        gap: clamp(15px, 3vw, 42px);
+        height: 43px;
+        position: relative;
+        z-index: 6;
+        overflow: auto;
+        font-family: system-ui, "Noto Sans CJK SC", sans-serif;
+      }
+      .research-rail a {
+        display: flex;
+        align-items: center;
+        min-height: 39px;
+        white-space: nowrap;
+        font-weight: 500;
+        text-decoration: none;
+        font-size: 14px;
+        color: inherit;
+        border: 0;
+        border-bottom: 2px solid transparent;
+      }
+      .research-rail a[aria-current="page"],
+      .research-rail a:hover {
+        color: var(--accent);
+        border-bottom-color: currentColor;
+      }
+      .research-rail a[aria-current="page"] {
+        font-weight: 650;
+      }
+      html:lang(zh) .research-rail .rail-en,
+      html:lang(en) .research-rail .rail-zh {
+        display: none;
+      }
+      @media (max-width: 630px) {
+        .research-rail {
+          height: 41px;
+          gap: 0;
+          padding: 0 6px;
+          justify-content: space-around;
+        }
+        .research-rail a {
+          font-size: 12px;
+          padding: 0 3px;
+        }
+      }
+      @media (max-width: 420px) {
+        .research-rail a {
+          font-size: 11px;
+          padding: 0 2px;
+        }
+        .research-rail .optional {
+          display: none;
+        }
+      }
+    </style></head
+  >
+  <body id="top"
+    ><div class="research-rail" role="navigation" aria-label="Sen Zeng · Research"
+      ><a href="index.html"><span class="rail-zh">学术主页</span><span class="rail-en">Profile</span></a
+      ><a href="daily.html"
+        ><span class="rail-zh">每日推荐</span><span class="rail-en">Daily<span class="optional"> papers</span></span></a
+      ><a href="library.html"><span class="rail-zh">研读备份</span><span class="rail-en">Library</span></a
+      ><a href="workshops.html"
+        ><span class="rail-zh">会议<span class="optional">与挑战赛</span></span
+        ><span class="rail-en">Workshops</span></a
+      ><a href="layouts.html" aria-current="page"><span class="rail-zh">三版主页</span><span class="rail-en">Layouts</span></a></div
+    >
+    <a class="skip" href="#content">跳到正文</a>
+    <div class="ink-page">
+      <header class="mast">
+        <a href="#top" class="signature" aria-label="曾森学术主页，回到页首"
+          ><span class="seal" aria-hidden="true">SZ</span><span class="mast-title">学术主页</span></a
+        >
+        <nav aria-label="主要栏目"
+          ><a href="#papers">论文</a><a href="#research">研究方向</a><a href="#experience">经历</a><a href="#contact">联系</a></nav
+        >
+      </header>
+      <main id="content">
+        <section class="hero" aria-labelledby="person">
+          <div class="hero-text">
+            <p class="affiliation">香港大学 · 博士研究生</p>
+            <h1 id="person"><span class="name-en" lang="en">Sen Zeng</span><span class="name-zh">曾森</span></h1>
+            <p class="discipline">心脏多模态基础模型与世界模型</p>
+            <p class="intro">我研究医学影像与多模态学习。我希望结合心电、脉搏波和心血管影像，刻画个体的心脏状态，理解疾病如何随时间进展。</p>
+            <div class="hero-links"
+              ><a href="#papers">论文与预印本 ↓</a
+              ><a href="https://scholar.google.com/citations?user=HS-VipYAAAAJ&amp;hl=zh-TW">Google Scholar ↗</a></div
+            >
+          </div>
+          <figure class="portrait-frame"
+            ><img
+              src="data:image/jpeg;base64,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"
+              alt="曾森的肖像"
+              width="158"
+              height="189"
+              style="height: auto"
+          /></figure>
+        </section>
+        <section class="reading-section paper-section" id="papers" aria-labelledby="paper-heading">
+          <div class="section-side"
+            ><h2 id="paper-heading">论文与预印本</h2><p class="en" lang="en">Publications</p>
+            <div class="paper-search" hidden>
+              <label for="paper-query">检索论文</label>
+              <input id="paper-query" type="search" placeholder="输入题名或关键词" autocomplete="off" aria-controls="paper-results" />
+              <span id="paper-count" role="status" aria-live="polite"></span> </div
+          ></div>
+          <div class="section-body paper-content" id="paper-results"
+            ><div class="paper-list">
+              <article class="paper"
+                ><p class="paper-meta">2026 · arXiv 预印本 · 第一作者</p><h3>TokenSeg</h3
+                ><p class="paper-title" lang="en">TokenSeg: Efficient 3D Medical Image Segmentation via Hierarchical Visual Token Compression</p
+                ><p class="paper-desc"
+                  >三维影像分割需要多少视觉 token？我们以层次化压缩保留边界信息，在乳腺 DCE-MRI
+                  上研究精度与显存开销的权衡，并在心脏和脑部数据上检验泛化能力。</p
+                ><a class="paper-link" href="https://arxiv.org/abs/2601.04519">阅读预印本 ↗</a></article
+              >
+
+              <article class="paper"
+                ><p class="paper-meta">2025 · IEEE BIBM · 第一作者</p><h3>EDSAN</h3
+                ><p class="paper-title" lang="en"
+                  >Enhancing Dual-Stream Attention Network: A Novel Multimodal Fusion Approach for Cognitive Assessment in Cerebral Small Vessel
+                  Disease</p
+                ><p class="paper-desc">融合 T1 加权 MRI 与扩散张量成像，研究脑小血管病患者的认知状态。双流注意力让两类影像在特征层面交换信息。</p
+                ><a class="paper-link" href="https://doi.org/10.1109/BIBM66473.2025.11356140">阅读论文 ↗</a></article
+              >
+              <article class="paper"
+                ><p class="paper-meta">2025 · IEEE BIBM · 合作作者</p><h3>TGS-LGP</h3
+                ><p class="paper-title" lang="en">TGS-LGP: Text-Guided Medical Image Segmentation Via Local-Global Perception</p
+                ><p class="paper-desc">探索如何用文本引导医学图像分割，同时利用局部细节与全局上下文。</p
+                ><a class="paper-link" href="https://doi.org/10.1109/BIBM66473.2025.11356126">阅读论文 ↗</a></article
+              >
+              <article class="paper"
+                ><p class="paper-meta">2024 · MICCAI · 合作作者</p><h3>Perspective⁺ Unet</h3
+                ><p class="paper-title" lang="en"
+                  >Perspective⁺ Unet: Enhancing Segmentation with Bi-Path Fusion and Efficient Non-Local Attention for Superior Receptive Fields</p
+                ><p class="paper-desc">使用双路径编码和高效非局部注意力，在多器官与心脏影像分割中兼顾精细轮廓和远距离空间关系。</p
+                ><a class="paper-link" href="https://doi.org/10.1007/978-3-031-72114-4_48">阅读论文 ↗</a></article
+              >
+              <article class="paper"
+                ><p class="paper-meta">2022 · arXiv 预印本 · 合作作者</p><h3>眼科神经符号学习</h3
+                ><p class="paper-title" lang="en">Neuro-symbolic Learning: Principles and Applications in Ophthalmology</p
+                ><p class="paper-desc">从眼科应用出发，探讨神经网络的学习能力与符号知识、逻辑推理之间的结合。</p
+                ><a class="paper-link" href="https://arxiv.org/abs/2208.00374">阅读预印本 ↗</a></article
+              ></div
+            ><p id="empty-papers" hidden>没有找到匹配的条目。</p></div
+          >
+        </section>
+        <section class="reading-section" id="research" aria-labelledby="research-heading">
+          <div class="section-side"><h2 id="research-heading">研究方向</h2><p class="en" lang="en">Research interests</p></div>
+          <div class="section-body topic-list"
+            ><div class="topics"
+              ><article class="topic"
+                ><h3>心脏多模态基础模型</h3
+                ><p
+                  >如何把心电图（ECG）的电活动、光电容积脉搏波（PPG）的外周血容量变化，与心脏磁共振（CMR）和 CT
+                  血管成像（CTA）的结构信息联系起来？我希望研究跨模态预训练，以及模态缺失时仍可使用的心脏表征。</p
+                ></article
+              ><article class="topic"
+                ><h3>心脏世界模型</h3
+                ><p
+                  >临床随访有间隔，穿戴设备却能连续记录信号。我希望利用这些时间尺度不同的观测预测疾病轨迹，探索不同干预下的可能进展，并量化预测的不确定性。</p
+                ></article
+              ><article class="topic"
+                ><h3>个体化心脏数字孪生</h3
+                ><p
+                  >我的长期目标是让个体模型随新检查和随访持续更新。以心力衰竭为例，我希望检验同一位患者的信号与影像变化，能否改善对后续心功能的预测。</p
+                ></article
+              ><p class="topic-reference"
+                >相关研讨会　<a class="" href="https://med-wm.github.io/aaai27-mwm/">AAAI-27 Workshop on Medical World Models ↗</a></p
+              ></div
+            ></div
+          >
+        </section>
+        <section class="reading-section" id="experience" aria-labelledby="experience-heading">
+          <div class="section-side"><h2 id="experience-heading">学术经历</h2><p class="en" lang="en">Background</p></div>
+          <div class="section-body career-body"
+            ><div class="bio-block"
+              ><div class="profile-bio"
+                ><p
+                  >我在香港大学攻读医疗多模态 AI 方向博士，导师是香港大学李嘉诚医学院心脏科临床教授<a
+                    class=""
+                    href="https://medic.hku.hk/en/Staff/University-Academic-Staff/Prof-YIU-Kai-Hang/Prof-YIU-Kai-Hang-Profile"
+                    >姚启恒（Kai-Hang Yiu）</a
+                  >。此前，我在清华大学获得生物医学工程硕士学位。</p
+                ><p
+                  >导师团队以心脏成像与临床大数据研究冠心病、心力衰竭和瓣膜病，也关注非接触式心血管监测与医疗 AI
+                  的临床应用。我希望在这样的临床背景下研究心脏状态的变化，也欢迎其他器官系统的影像、生理信号与临床数据分析合作。</p
+                ></div
+              ></div
+            ><div class="career"
+              ><h3>教育背景</h3
+              ><ul class="career-list"
+                ><li><time>2026.09 至今</time><strong>香港大学</strong><span>博士研究生 · 医疗多模态 AI</span></li
+                ><li><time>2022.08–2025.07</time><strong>清华大学</strong><span>硕士 · 生物医学工程</span></li
+                ><li><time>2020 夏</time><strong>北京大学</strong><span>计算机科学访学</span></li
+                ><li><time>2014–2018</time><strong>西北农林科技大学</strong><span>工学学士</span></li></ul
+              ><details class="career-extra"
+                ><summary>研究与产业经历</summary
+                ><ul class="career-list"
+                  ><li
+                    ><time>2026.04–07</time><strong>华声医疗科技 · 图像算法工程师</strong
+                    ><span>乳腺超声病灶分割与医师核验流程，多模态良恶性分类方案。</span></li
+                  ><li
+                    ><time>2026.01–03</time><strong>字节跳动 · 科研 Agent 与大模型评测</strong
+                    ><span>将论文研究问题转化为可执行任务，搭建自动评分与结果追溯流程。</span></li
+                  ><li
+                    ><time>2025.09–12</time><strong>香港大学 · 科研助理</strong
+                    ><span>在电子工程系和李嘉诚医学院的医学成像与信号处理实验室，搭建同步 EEG–fMRI 预处理与特征提取流程。</span></li
+                  ><li
+                    ><time>2023–2025</time><strong>浙江大学丽水医院与杭州电子科技大学丽水研究院 · 研究实习</strong
+                    ><span>与临床医师合作构建脑小血管病和乳腺 DCE-MRI 数据集，开展多模态建模及验证。</span></li
+                  ></ul
+                ></details
+              ><details class="career-extra"
+                ><summary>学术服务与研究之外</summary><p>会议审稿包括 ISBI 2026、ICME 2026、ICASSP 2027 和 IJCNN 2027。</p
+                ><p
+                  >我也热爱赛艇与摄影。作为清华赛艇队队员，我参加了 2024 年深圳 X9 赛艇联赛并随队获年度积分总冠军。2023 年成为视觉中国签约摄影师。</p
+                ></details
+              ></div
+            ></div
+          >
+        </section>
+        <section class="reading-section" id="contact" aria-labelledby="contact-heading">
+          <div class="section-side"><h2 id="contact-heading">学术联系</h2><p class="en" lang="en">Contact</p></div>
+          <div class="section-body contact-links"
+            ><span class="contact-links"
+              ><a class="" href="https://scholar.google.com/citations?user=HS-VipYAAAAJ&amp;hl=zh-TW">Google Scholar ↗</a
+              ><a class="" href="mailto:zengsen26@connect.hku.hk">港大邮箱 ↗</a></span
+            ></div
+          >
+        </section>
+      </main>
+      <footer><span class="footer-sig" lang="en">Sen Zeng</span><a href="#top">回到页首 ↑</a></footer>
+    </div>
+
+    <script>
+      const searchBox = document.querySelector(".paper-search");
+      const searchField = document.querySelector("#paper-query");
+      const count = document.querySelector("#paper-count");
+      const emptyState = document.querySelector("#empty-papers");
+      const papers = Array.from(document.querySelectorAll(".paper-list .paper"));
+      function normalizeText(text) {
+        return text.normalize("NFKC").toLocaleLowerCase().replace(/\s+/g, " ").trim();
+      }
+      const entries = papers.map((paper) => ({ paper, text: normalizeText(paper.textContent) }));
+      function filterPapers() {
+        const words = normalizeText(searchField.value).split(" ").filter(Boolean);
+        let shown = 0;
+        for (const entry of entries) {
+          const matches = words.every((word) => entry.text.includes(word));
+          entry.paper.hidden = !matches;
+          if (matches) shown++;
+        }
+        emptyState.hidden = shown > 0;
+        count.textContent = words.length ? "找到 " + shown + " 条" : "";
+      }
+      if (papers.length) {
+        searchBox.hidden = false;
+        searchField.addEventListener("input", filterPapers);
+        filterPapers();
+      }
+    </script>
+  </body>
+</html>
