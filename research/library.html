@@ -2291,8 +2291,8 @@
           const messages = {
             ready: summary(),
             offline: say(
-              "存档 · " + summary() + " 联网运行本地版或打开在线页可获取新一期。",
-              "Archive · " + summary() + " Open the hosted page or run the local server for updates."
+              "存档 · " + summary() + " 打开「每日推荐」查看最新一期。",
+              "Archive · " + summary() + " Open Daily papers for the latest edition."
             ),
             checking: say("正在检查来源，当前可继续阅读。", "Checking sources. You can keep reading."),
             pending: say("正在更新本期目录，先展示 " + data.day + " 的记录。", "Updating the feed. Showing the " + data.day + " snapshot."),
@@ -2322,7 +2322,7 @@
           try {
             const suffix = "?day=" + new Date().toISOString().slice(0, 10) + (manual ? "&time=" + Date.now() : "");
             const feeds = [
-              "https://raw.githubusercontent.com/ZengSen1/zengsen.github.io/main/research/latest.json",
+              "https://raw.githubusercontent.com/ZengSen1/zengsen.github.io/research-live/research/latest.json",
               new URL("latest.json", document.baseURI).href,
             ];
             let response;

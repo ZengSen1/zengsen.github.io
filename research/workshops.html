@@ -2352,7 +2352,7 @@
           try {
             const suffix = "?day=" + new Date().toISOString().slice(0, 10) + (manual ? "&time=" + Date.now() : "");
             const feeds = [
-              "https://raw.githubusercontent.com/ZengSen1/zengsen.github.io/main/research/latest.json",
+              "https://raw.githubusercontent.com/ZengSen1/zengsen.github.io/research-live/research/latest.json",
               new URL("latest.json", document.baseURI).href,
             ];
             let response;
