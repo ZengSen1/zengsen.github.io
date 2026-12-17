@@ -431,8 +431,7 @@
         letter-spacing: -0.04em;
         margin-bottom: 9px;
       }
-      .topic p,
-      .profile p {
+      .topic p {
         color: var(--muted);
         font-size: 16px;
         line-height: 1.7;
@@ -483,21 +482,6 @@
       }
       .more[open] summary {
         margin-bottom: 12px;
-      }
-      .profile {
-        display: grid;
-        grid-template-columns: 0.75fr 1.45fr;
-        gap: 30px;
-      }
-      .profile p + p {
-        margin-top: 12px;
-      }
-      .profile .contact {
-        display: flex;
-        align-items: baseline;
-        gap: 24px;
-        flex-wrap: wrap;
-        margin-top: 20px;
       }
       .foot {
         padding-block: 20px;
@@ -625,10 +609,6 @@
           grid-template-columns: 1fr;
           gap: 5px;
           padding: 16px 0;
-        }
-        .profile {
-          grid-template-columns: 1fr;
-          gap: 18px;
         }
         .cmr canvas,
         .cta canvas {
@@ -982,12 +962,14 @@
         background: #0b2229;
       }
       .hero {
-        padding-block: clamp(34px, 3.6vw, 58px) clamp(23px, 2.35vw, 36px);
-        gap: clamp(12px, 2vw, 38px);
-        grid-template-columns: minmax(0, 0.86fr) minmax(0, 1.14fr);
+        padding-block: clamp(30px, 2.75vw, 46px) clamp(32px, 3vw, 48px);
+        gap: clamp(22px, 2.6vw, 42px);
+        grid-template-columns: minmax(0, 46fr) minmax(0, 54fr);
       }
       .hero .intro {
-        padding-bottom: 20px;
+        max-width: 610px;
+        container-type: inline-size;
+        scroll-margin-top: 20px;
       }
       .hero .specialty {
         max-width: 26ch;
@@ -995,7 +977,86 @@
         line-height: 1.18;
       }
       .hero .intro-text {
-        max-width: 46ch;
+        max-width: 60ch;
+        line-height: 1.56;
+        text-wrap: pretty;
+      }
+      .intro-text p + p {
+        margin-top: 0.75em;
+      }
+      .intro-text a {
+        white-space: nowrap;
+        color: #f9e0cc;
+        text-decoration-color: #dca481;
+        text-decoration-thickness: 1px;
+        text-underline-offset: 3px;
+      }
+      .intro-text a:hover {
+        text-decoration-color: currentColor;
+      }
+      .bio-contact,
+      .bio-contact .email {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+      }
+      .hero .intro .hero-links,
+      .bio-contact {
+        column-gap: clamp(15px, 4cqi, 24px);
+      }
+      .bio-contact .email svg {
+        flex: none;
+        color: #f3bf99;
+      }
+      @container (max-width: 495px) {
+        .hero .intro .hero-links {
+          flex-wrap: nowrap;
+        }
+        .bio-contact {
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 4px;
+        }
+        .hero .intro .hero-links .primary {
+          padding: 10px 12px;
+        }
+      }
+      @container (max-width: 362px) {
+        .hero .intro .hero-links a {
+          font-size: 13px;
+        }
+        .hero .intro .hero-links .primary {
+          padding: 9px 10px;
+        }
+      }
+      @container (max-width: 321px) {
+        .hero .intro .hero-links {
+          column-gap: 10px;
+        }
+        .hero .intro .hero-links a {
+          font-size: 12px;
+        }
+        .hero .intro .hero-links .primary {
+          padding: 8px;
+        }
+        .bio-contact .email svg {
+          display: none;
+        }
+      }
+      @media print {
+        .intro-text a {
+          color: inherit;
+        }
+        .hero .intro .hero-links {
+          display: block;
+        }
+        .hero-links .primary,
+        .bio-contact svg {
+          display: none;
+        }
+        .hero .intro .textlink {
+          color: #222;
+        }
       }
       .primary {
         display: inline-flex;
@@ -1379,7 +1440,7 @@
       }
       @media (max-width: 940px) {
         .hero {
-          grid-template-columns: 0.9fr 1.1fr;
+          grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
         }
         .atlas .scene {
           aspect-ratio: 1.33;
@@ -1924,8 +1985,8 @@
               width="208"
               height="40" /></a
           ><nav aria-label="Main navigation"
-            ><button class="nav-gallery" data-open="echo">Modalities</button><a href="#research">Research</a><a href="#publications">Publications</a
-            ><a href="#about">About</a
+            ><a href="#about">About</a><button class="nav-gallery" data-open="echo">Modalities</button><a href="#research">Research</a
+            ><a href="#publications">Publications</a
             ><a class="nav-contact" href="mailto:zengsen26@connect.hku.hk">Contact <i class="ext" aria-hidden="true"></i></a></nav
           ><div class="language-switcher" role="group" aria-label="Page language" hidden
             ><button type="button" lang="en" data-lang="en" aria-pressed="true">English</button
@@ -1933,16 +1994,47 @@
           ></header
         >
         <main class="hero" aria-labelledby="name"
-          ><div class="intro">
+          ><div class="intro" id="about">
             <h1 id="name">Sen Zeng</h1><p class="specialty">Multimodal foundation models and world models for cardiology</p>
-            <p class="intro-text"
-              >I’m a PhD researcher in medical AI at the University of Hong Kong. I study how cardiac signals, images and clinical histories can help
-              predict changes in heart function.</p
-            >
-            <div class="hero-links"
-              ><a class="primary" href="#research">My research <span aria-hidden="true">↓</span></a>
-              <a class="textlink" href="https://scholar.google.com/citations?user=HS-VipYAAAAJ&amp;hl=en"
-                >Google Scholar <i class="ext" aria-hidden="true"></i></a></div></div
+            <div class="intro-text">
+              <p
+                >I am a PhD researcher in medical AI at the University of Hong Kong, supervised by
+                <a href="https://medic.hku.hk/en/Staff/University-Academic-Staff/Prof-YIU-Kai-Hang/Prof-YIU-Kai-Hang-Profile"
+                  >Professor Kai-Hang Yiu</a
+                >. I study how cardiac signals, images and clinical histories can help predict changes in heart function.</p
+              >
+              <p
+                >I earned my master’s degree in biomedical engineering at Tsinghua University. My previous work spans medical image segmentation,
+                multimodal neuroimaging and knowledge graph reasoning.</p
+              >
+              <p
+                >I welcome collaborations on cardiovascular AI and on the analysis of medical images, physiological signals and longitudinal clinical
+                data across specialties.</p
+              >
+            </div>
+            <div class="hero-links">
+              <a class="primary" href="#research">My research <span aria-hidden="true">↓</span></a>
+              <div class="bio-contact">
+                <a class="textlink" href="https://scholar.google.com/citations?user=HS-VipYAAAAJ&amp;hl=en"
+                  >Google Scholar <i class="ext" aria-hidden="true"></i
+                ></a>
+                <a class="textlink email" href="mailto:zengsen26@connect.hku.hk"
+                  ><svg
+                    aria-hidden="true"
+                    width="17"
+                    height="16"
+                    viewBox="0 0 20 18"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.45"
+                    stroke-linejoin="round"
+                  >
+                    <rect x="1.5" y="2.5" width="17" height="13" rx="2" />
+                    <path d="M2 4 10 10 18 4" /></svg
+                  >zengsen26@connect.hku.hk</a
+                >
+              </div>
+            </div> </div
           ><figure class="atlas" aria-labelledby="atlas-caption"
             ><div class="scene"
               ><div
@@ -2244,22 +2336,6 @@
           ></details
         ></section
       >
-      <section class="sect profile" id="about" aria-labelledby="about-heading"
-        ><h2 id="about-heading">About me</h2
-        ><div
-          ><p
-            >I am a PhD researcher at the University of Hong Kong, supervised by
-            <a href="https://medic.hku.hk/en/Staff/University-Academic-Staff/Prof-YIU-Kai-Hang/Prof-YIU-Kai-Hang-Profile">Professor Kai-Hang Yiu</a>.
-            I earned my master’s degree in biomedical engineering at Tsinghua University. My previous work spans medical image segmentation,
-            multimodal neuroimaging and knowledge graph reasoning.</p
-          ><p
-            >I welcome collaborations on cardiovascular AI and on the analysis of medical images, physiological signals and longitudinal clinical data
-            across specialties.</p
-          ><div class="contact"
-            ><a href="mailto:zengsen26@connect.hku.hk">zengsen26@connect.hku.hk</a
-            ><a href="https://scholar.google.com/citations?user=HS-VipYAAAAJ&amp;hl=en"
-              >Google Scholar <i class="ext" aria-hidden="true"></i></a></div></div
-      ></section>
       <details class="references"
         ><summary>Imaging sources and licenses</summary>
         <p>The two teaching clips come from different studies. The ECG is simulated. The coronary tree is an animated anatomical illustration.</p>
@@ -2474,13 +2550,14 @@
           "Contributing author. Bi-path fusion and efficient non-local attention for anatomical segmentation.":
             "合作作者。将双路径融合与高效非局部注意力用于解剖结构分割。",
           "Contributing author. A study of neural and symbolic methods in ophthalmology.": "合作作者。探讨神经网络与符号推理方法在眼科学中的结合。",
-          "About me": "关于我",
-          "I am a PhD researcher at the University of Hong Kong, supervised by": "我在香港大学攻读博士，导师为",
+          "I am a PhD researcher in medical AI at the University of Hong Kong, supervised by": "我在香港大学攻读医疗人工智能方向博士学位，师从",
           "Professor Kai-Hang Yiu": "姚启恒教授",
-          ". I earned my master’s degree in biomedical engineering at Tsinghua University. My previous work spans medical image segmentation, multimodal neuroimaging and knowledge graph reasoning.":
-            "。此前，我在清华大学获得生物医学工程硕士学位。我的研究经历涵盖医学图像分割、多模态神经影像分析和知识图谱推理。",
+          ". I study how cardiac signals, images and clinical histories can help predict changes in heart function.":
+            "。我研究如何结合心脏信号、医学影像和临床病史，预测心功能的变化。",
+          "I earned my master’s degree in biomedical engineering at Tsinghua University. My previous work spans medical image segmentation, multimodal neuroimaging and knowledge graph reasoning.":
+            "我在清华大学获得生物医学工程硕士学位。此前的研究涵盖医学图像分割、多模态神经影像分析和知识图谱推理。",
           "I welcome collaborations on cardiovascular AI and on the analysis of medical images, physiological signals and longitudinal clinical data across specialties.":
-            "欢迎就心血管人工智能开展合作，也欢迎交流其他专科的医学影像、生理信号和纵向临床数据分析。",
+            "我期待与不同专科的研究者合作，探索心血管人工智能以及医学影像、生理信号和纵向临床数据的分析方法。",
           "Sen Zeng · The University of Hong Kong": "曾森 · 香港大学",
           "Back to top ↑": "返回页首 ↑",
           "Main navigation": "主导航",
@@ -2491,8 +2568,6 @@
           "Publications & preprints": "论文与预印本",
           "Three additional publications and preprints": "其他三篇论文与预印本",
           Modalities: "四种模态",
-          "I’m a PhD researcher in medical AI at the University of Hong Kong. I study how cardiac signals, images and clinical histories can help predict changes in heart function.":
-            "我在香港大学攻读医疗人工智能方向博士，研究如何结合心脏电信号、医学影像和临床病史，预测心功能的变化。",
           "My research": "研究方向",
           "A rotating heart model alternates between an anatomical rendering and a digital mesh.":
             "三维心脏模型在旋转中从写实解剖外观过渡到数字网格，再回到写实外观。",
@@ -2566,7 +2641,7 @@
           if (Object.hasOwn(translations, key)) {
             const offset = node.data.indexOf(en);
             const zh = node.data.slice(0, offset) + translations[key] + node.data.slice(offset + en.length);
-            textBindings.push({ node, en: node.data, zh });
+            textBindings.push({ node, en: node.data, zh: node.nextElementSibling?.matches(".intro-text a") ? zh.trimEnd() : zh });
           }
         }
         const description = document.querySelector('meta[name="description"]');
