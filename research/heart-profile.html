@@ -987,8 +987,7 @@
       .intro-text a:hover {
         text-decoration-color: currentColor;
       }
-      .bio-contact,
-      .bio-contact .email {
+      .bio-contact {
         display: flex;
         align-items: center;
         gap: 6px;
@@ -996,10 +995,6 @@
       .hero .intro .hero-links,
       .bio-contact {
         column-gap: clamp(15px, 4cqi, 24px);
-      }
-      .bio-contact .email svg {
-        flex: none;
-        color: #f3bf99;
       }
       @container (max-width: 495px) {
         .hero .intro .hero-links {
@@ -1031,9 +1026,6 @@
         }
         .hero .intro .hero-links .primary {
           padding: 8px;
-        }
-        .bio-contact .email svg {
-          display: none;
         }
       }
       @media print {
@@ -2457,13 +2449,20 @@
                 >I am a PhD student in medical AI at the University of Hong Kong, supervised by
                 <a href="https://medic.hku.hk/en/Staff/University-Academic-Staff/Prof-YIU-Kai-Hang/Prof-YIU-Kai-Hang-Profile"
                   >Professor Kai-Hang Yiu</a
-                >. I study how cardiac signals, images and clinical histories can help predict changes in heart function.</p
+                >.</p
               >
               <p
-                >I earned my master’s degree in biomedical engineering at Tsinghua University. My previous work spans medical image segmentation,
-                multimodal neuroimaging and knowledge graph reasoning.</p
+                >My research interests include cardiac digital twins and world models that combine ECGs, cardiac images and clinical records to
+                predict disease progression.</p
               >
-              <p>Open to collaborations in cardiovascular AI and medical data analysis.</p>
+              <p
+                >Before starting my PhD, I earned a master’s degree in biomedical engineering from Tsinghua University. My previous work focused on
+                medical image segmentation, multimodal neuroimaging and knowledge graph reasoning.</p
+              >
+              <p
+                >Open to research discussions and collaborations in cardiovascular AI and medical data analysis.<br />Feel free to contact me at
+                <a class="email" href="mailto:zengsen26@connect.hku.hk">zengsen26@connect.hku.hk</a>.</p
+              >
             </div>
             <div class="hero-links">
               <a class="primary" href="#research">My research <span aria-hidden="true">↓</span></a>
@@ -2471,21 +2470,6 @@
                 <a class="textlink" href="https://scholar.google.com/citations?user=HS-VipYAAAAJ&amp;hl=en"
                   >Google Scholar <i class="ext" aria-hidden="true"></i
                 ></a>
-                <a class="textlink email" href="mailto:zengsen26@connect.hku.hk"
-                  ><svg
-                    aria-hidden="true"
-                    width="17"
-                    height="16"
-                    viewBox="0 0 20 18"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.45"
-                    stroke-linejoin="round"
-                  >
-                    <rect x="1.5" y="2.5" width="17" height="13" rx="2" />
-                    <path d="M2 4 10 10 18 4" /></svg
-                  >zengsen26@connect.hku.hk</a
-                >
               </div>
             </div> </div
           ><figure class="atlas" aria-label="Cardiac anatomy and imaging" data-phase="surface"
@@ -3157,11 +3141,13 @@
           "Contributing author. A study of neural and symbolic methods in ophthalmology.": "合作作者。探讨神经网络与符号推理方法在眼科学中的结合。",
           "I am a PhD student in medical AI at the University of Hong Kong, supervised by": "我在香港大学攻读医疗人工智能方向博士学位，师从",
           "Professor Kai-Hang Yiu": "姚启恒教授",
-          ". I study how cardiac signals, images and clinical histories can help predict changes in heart function.":
-            "。我研究如何结合心脏信号、医学影像和临床病史，预测心功能的变化。",
-          "I earned my master’s degree in biomedical engineering at Tsinghua University. My previous work spans medical image segmentation, multimodal neuroimaging and knowledge graph reasoning.":
-            "我在清华大学获得生物医学工程硕士学位。此前的研究涵盖医学图像分割、多模态神经影像分析和知识图谱推理。",
-          "Open to collaborations in cardiovascular AI and medical data analysis.": "欢迎在心血管 AI 和医学数据分析方面交流合作。",
+          "My research interests include cardiac digital twins and world models that combine ECGs, cardiac images and clinical records to predict disease progression.":
+            "我的研究兴趣包括心脏数字孪生和世界模型，尤其关注如何结合心电图、心脏影像和临床记录预测疾病进展。",
+          "Before starting my PhD, I earned a master’s degree in biomedical engineering from Tsinghua University. My previous work focused on medical image segmentation, multimodal neuroimaging and knowledge graph reasoning.":
+            "攻读博士学位前，我在清华大学获得了生物医学工程硕士学位。此前的研究主要涉及医学图像分割、多模态神经影像分析和知识图谱推理。",
+          "Open to research discussions and collaborations in cardiovascular AI and medical data analysis.":
+            "欢迎交流心血管 AI 和医学数据分析方面的研究。",
+          "Feel free to contact me at": "如有合作意向，请联系",
           "Sen Zeng · The University of Hong Kong": "曾森 · 香港大学",
           "Back to top ↑": "返回页首 ↑",
           "Main navigation": "主导航",
@@ -3242,10 +3228,14 @@
           if (node.parentElement.closest("script, style, .language-switcher, .readout, .motion-text, [data-clip]")) continue;
           const en = node.data.trim();
           const key = en.replace(/\s+/g, " ");
+          if (key === "." && node.parentElement.matches(".intro-text p")) {
+            textBindings.push({ node, en: ".", zh: "。" });
+            continue;
+          }
           if (Object.hasOwn(translations, key)) {
             const offset = node.data.indexOf(en);
             const zh = node.data.slice(0, offset) + translations[key] + node.data.slice(offset + en.length);
-            textBindings.push({ node, en: node.data, zh: node.nextElementSibling?.matches(".intro-text a") ? zh.trimEnd() : zh });
+            textBindings.push({ node, en: node.data, zh: node.nextElementSibling?.matches(".intro-text a:not(.email)") ? zh.trimEnd() : zh });
           }
         }
         const description = document.querySelector('meta[name="description"]');
