@@ -1,28 +1,28 @@
 {
-  "day": "2026-12-18",
-  "fetched": "2026-12-18T07:06:54+00:00",
+  "day": "2026-12-19",
+  "fetched": "2026-12-19T06:39:12+00:00",
   "coverage": {
-    "ryai": { "ok": true, "checked": "2026-12-18", "count": 16 },
-    "ecm": { "ok": true, "checked": "2026-12-18", "count": 5 },
-    "ldh": { "ok": true, "checked": "2026-12-18", "count": 12 },
-    "npj": { "ok": true, "checked": "2026-12-18", "count": 53 },
-    "nbme": { "ok": true, "checked": "2026-12-18", "count": 2 },
-    "nm": { "ok": true, "checked": "2026-12-18", "count": 8 },
-    "media": { "ok": true, "checked": "2026-12-18", "count": 7 },
-    "tmi": { "ok": true, "checked": "2026-12-18", "count": 9 },
-    "rad": { "ok": true, "checked": "2026-12-18", "count": 3 },
-    "cvpr": { "ok": true, "checked": "2026-12-18", "count": 88 },
-    "miccai": { "ok": true, "checked": "2026-12-18", "count": 664 },
-    "icml": { "ok": true, "checked": "2026-12-18", "count": 49 },
-    "iclr": { "ok": true, "checked": "2026-12-18", "count": 43 },
-    "neurips": { "ok": true, "checked": "2026-12-18", "count": 117 },
-    "iccv": { "ok": true, "checked": "2026-12-18", "count": 45 },
-    "reason": { "ok": true, "checked": "2026-12-18", "count": 7 },
-    "clinic": { "ok": true, "checked": "2026-12-18", "count": 19 },
-    "nature": { "ok": true, "checked": "2026-12-18", "count": 722 },
-    "science": { "ok": true, "checked": "2026-12-18", "count": 27 },
-    "cell": { "ok": true, "checked": "2026-12-18", "count": 87 },
-    "clinical": { "ok": true, "checked": "2026-12-18", "count": 422 }
+    "ryai": { "ok": true, "checked": "2026-12-19", "count": 16 },
+    "ecm": { "ok": true, "checked": "2026-12-19", "count": 5 },
+    "ldh": { "ok": true, "checked": "2026-12-19", "count": 13 },
+    "npj": { "ok": true, "checked": "2026-12-19", "count": 53 },
+    "nbme": { "ok": true, "checked": "2026-12-19", "count": 2 },
+    "nm": { "ok": true, "checked": "2026-12-19", "count": 8 },
+    "media": { "ok": true, "checked": "2026-12-19", "count": 7 },
+    "tmi": { "ok": true, "checked": "2026-12-19", "count": 9 },
+    "rad": { "ok": true, "checked": "2026-12-19", "count": 5 },
+    "cvpr": { "ok": true, "checked": "2026-12-19", "count": 88 },
+    "miccai": { "ok": true, "checked": "2026-12-19", "count": 664 },
+    "icml": { "ok": true, "checked": "2026-12-19", "count": 49 },
+    "iclr": { "ok": true, "checked": "2026-12-19", "count": 43 },
+    "neurips": { "ok": true, "checked": "2026-12-19", "count": 117 },
+    "iccv": { "ok": true, "checked": "2026-12-19", "count": 45 },
+    "reason": { "ok": true, "checked": "2026-12-19", "count": 7 },
+    "clinic": { "ok": true, "checked": "2026-12-19", "count": 19 },
+    "nature": { "ok": true, "checked": "2026-12-19", "count": 721 },
+    "science": { "ok": true, "checked": "2026-12-19", "count": 28 },
+    "cell": { "ok": true, "checked": "2026-12-19", "count": 87 },
+    "clinical": { "ok": true, "checked": "2026-12-19", "count": 424 }
   },
   "papers": [
     {
@@ -98,18 +98,6 @@
       "k": "journal"
     },
     {
-      "id": "10.1148/ryai.251134",
-      "t": "ARNAI: Artifact Removal Network Based on Autoencoding and Inpainting for Robust Spinal Image Segmentation and Measurement",
-      "d": "2026-11-01",
-      "url": "https://doi.org/10.1148/ryai.251134",
-      "author": "Sang-Jin Park et al.",
-      "tags": ["分割与重建"],
-      "head": ["分割与重建"],
-      "ev": [],
-      "s": "ryai",
-      "k": "journal"
-    },
-    {
       "id": "10.1148/ryai.260161",
       "t": "Interpretable Deep Learning for Opportunistic Screening of Left Ventricular Dysfunction Using Chest Radiographs",
       "d": "2026-11-01",
@@ -117,6 +105,18 @@
       "author": "Sowon Jang et al.",
       "tags": ["心血管"],
       "head": ["心血管"],
+      "ev": [],
+      "s": "ryai",
+      "k": "journal"
+    },
+    {
+      "id": "10.1148/ryai.251134",
+      "t": "ARNAI: Artifact Removal Network Based on Autoencoding and Inpainting for Robust Spinal Image Segmentation and Measurement",
+      "d": "2026-11-01",
+      "url": "https://doi.org/10.1148/ryai.251134",
+      "author": "Sang-Jin Park et al.",
+      "tags": ["分割与重建"],
+      "head": ["分割与重建"],
       "ev": [],
       "s": "ryai",
       "k": "journal"
@@ -134,11 +134,11 @@
       "k": "journal"
     },
     {
-      "id": "10.1148/ryai.260357",
-      "t": "Anatomy-informed CT Spatial Phenotype Associated with Extrapancreatic Perineural Invasion in Resected Pancreatic Ductal Adenocarcinoma",
+      "id": "10.1148/ryai.261158",
+      "t": "Modular Automation in Radiology: Multiagent BT-RADS Classification",
       "d": "2026-11-01",
-      "url": "https://doi.org/10.1148/ryai.260357",
-      "author": "Chengwei Chen et al.",
+      "url": "https://doi.org/10.1148/ryai.261158",
+      "author": "Shahriar Faghani et al.",
       "tags": [],
       "head": [],
       "ev": [],
@@ -146,11 +146,11 @@
       "k": "journal"
     },
     {
-      "id": "10.1148/ryai.261158",
-      "t": "Modular Automation in Radiology: Multiagent BT-RADS Classification",
+      "id": "10.1148/ryai.260357",
+      "t": "Anatomy-informed CT Spatial Phenotype Associated with Extrapancreatic Perineural Invasion in Resected Pancreatic Ductal Adenocarcinoma",
       "d": "2026-11-01",
-      "url": "https://doi.org/10.1148/ryai.261158",
-      "author": "Shahriar Faghani et al.",
+      "url": "https://doi.org/10.1148/ryai.260357",
+      "author": "Chengwei Chen et al.",
       "tags": [],
       "head": [],
       "ev": [],
@@ -170,18 +170,6 @@
       "k": "journal"
     },
     {
-      "id": "10.1148/ryai.260591",
-      "t": "Automation Bias and Deskilling in Radiology AI: A Confidence-stratified Triage Model for Workflow Integration",
-      "d": "2026-11-01",
-      "url": "https://doi.org/10.1148/ryai.260591",
-      "author": "Nalan Karunanayake et al.",
-      "tags": [],
-      "head": [],
-      "ev": [],
-      "s": "ryai",
-      "k": "journal"
-    },
-    {
       "id": "10.1148/ryai.260515",
       "t": "Comparative Performance of Federated and Centralized Learning for Brain Tumor Classification and Segmentation",
       "d": "2026-11-01",
@@ -189,6 +177,18 @@
       "author": "Anish Narayan et al.",
       "tags": ["分割与重建", "肿瘤影像", "神经影像"],
       "head": ["分割与重建", "肿瘤影像", "神经影像"],
+      "ev": [],
+      "s": "ryai",
+      "k": "journal"
+    },
+    {
+      "id": "10.1148/ryai.260591",
+      "t": "Automation Bias and Deskilling in Radiology AI: A Confidence-stratified Triage Model for Workflow Integration",
+      "d": "2026-11-01",
+      "url": "https://doi.org/10.1148/ryai.260591",
+      "author": "Nalan Karunanayake et al.",
+      "tags": [],
+      "head": [],
       "ev": [],
       "s": "ryai",
       "k": "journal"
@@ -326,6 +326,18 @@
       "k": "journal"
     },
     {
+      "id": "10.1016/j.landig.2026.101072",
+      "t": "Patient-facing generative artificial intelligence: interpretive influence and system-level evaluation",
+      "d": "2026-12",
+      "url": "https://doi.org/10.1016/j.landig.2026.101072",
+      "author": "Apurva Parikh et al.",
+      "tags": ["基础模型", "医学大模型"],
+      "head": ["基础模型", "医学大模型"],
+      "ev": [],
+      "s": "ldh",
+      "k": "journal"
+    },
+    {
       "id": "10.1016/j.landig.2026.101050",
       "t": "Examining reliance patterns on AI advice in medical imaging: a mixed-methods, randomised, crossover experiment",
       "d": "2026-11",
@@ -419,6 +431,30 @@
       "head": [],
       "ev": [],
       "s": "ldh",
+      "k": "journal"
+    },
+    {
+      "id": "10.1038/s41746-026-03708-w",
+      "t": "Evaluating public AI-ECG foundation models across diverse real-world clinical cohorts",
+      "d": "2026-12-18",
+      "url": "https://doi.org/10.1038/s41746-026-03708-w",
+      "author": "Yotam Hadari et al.",
+      "tags": ["心血管", "基础模型"],
+      "head": ["心血管", "基础模型"],
+      "ev": [],
+      "s": "npj",
+      "k": "journal"
+    },
+    {
+      "id": "10.1038/s41746-026-03703-1",
+      "t": "Vision transformer based assessment of echocardiographic image suitability improves prediction of outcomes in heart failure",
+      "d": "2026-12-18",
+      "url": "https://doi.org/10.1038/s41746-026-03703-1",
+      "author": "Aida Romano-Martinez et al.",
+      "tags": ["心血管"],
+      "head": ["心血管"],
+      "ev": [],
+      "s": "npj",
       "k": "journal"
     },
     {
@@ -950,18 +986,6 @@
       "k": "journal"
     },
     {
-      "id": "10.1038/s41746-026-03447-y",
-      "t": "Collaborative generalist-specialist AI for safe worklist deprioritization of non-contrast brain computed tomography",
-      "d": "2026-11-05",
-      "url": "https://doi.org/10.1038/s41746-026-03447-y",
-      "author": "Seungjun Lee et al.",
-      "tags": ["神经影像"],
-      "head": ["神经影像"],
-      "ev": [],
-      "s": "npj",
-      "k": "journal"
-    },
-    {
       "id": "10.1038/s41746-026-03303-z",
       "t": "Performance of artificial intelligence for fracture detection: an umbrella review and second-order-meta-analysis",
       "d": "2026-10-27",
@@ -1040,18 +1064,6 @@
       "url": "https://doi.org/10.1038/s41746-026-03331-9",
       "author": "Qian Li et al.",
       "tags": ["肿瘤影像"],
-      "head": [],
-      "ev": [],
-      "s": "npj",
-      "k": "journal"
-    },
-    {
-      "id": "10.1038/s41746-026-03246-5",
-      "t": "A scoping review of artificial intelligence-enabled wearables for medication adherence",
-      "d": "2026-09-14",
-      "url": "https://doi.org/10.1038/s41746-026-03246-5",
-      "author": "Ying Chen et al.",
-      "tags": ["纵向预测"],
       "head": [],
       "ev": [],
       "s": "npj",
@@ -1367,6 +1379,30 @@
       "head": ["基础模型"],
       "ev": [],
       "s": "tmi",
+      "k": "journal"
+    },
+    {
+      "id": "10.1148/radiol.261741",
+      "t": "Leave-Top-Feature-Out Validation: Addressing the Absence of Ground Truth in Feature Importance for AI-Based Cardiac MRI Radiomics",
+      "d": "2026-12-18",
+      "url": "https://doi.org/10.1148/radiol.261741",
+      "author": "Yoshiyasu Takefuji",
+      "tags": ["心血管"],
+      "head": ["心血管"],
+      "ev": [],
+      "s": "rad",
+      "k": "journal"
+    },
+    {
+      "id": "10.1148/radiol.263203",
+      "t": "Outcome-Validated Prediction Versus Model-Internal Feature Ranking in AI-Based Cardiac MRI Radiomics",
+      "d": "2026-12-18",
+      "url": "https://doi.org/10.1148/radiol.263203",
+      "author": "Bing-Hua Chen et al.",
+      "tags": ["心血管"],
+      "head": ["心血管"],
+      "ev": [],
+      "s": "rad",
       "k": "journal"
     },
     {
@@ -13790,19 +13826,6 @@
       "k": "workshop"
     },
     {
-      "id": "10.1038/s41746-024-01391-3",
-      "t": "SurgeryLLM: a retrieval-augmented generation large language model framework for surgical decision support and workflow enhancement",
-      "d": "2024-12-18",
-      "url": "https://doi.org/10.1038/s41746-024-01391-3",
-      "author": "Chin Siang Ong et al.",
-      "tags": ["基础模型", "医学大模型"],
-      "head": ["基础模型"],
-      "ev": [],
-      "s": "nature",
-      "k": "journal",
-      "venue": "NPJ digital medicine"
-    },
-    {
       "id": "10.1038/s41746-024-01366-4",
       "t": "Probabilistic medical predictions of large language models",
       "d": "2024-12-19",
@@ -20225,45 +20248,6 @@
       "venue": "NPJ digital medicine"
     },
     {
-      "id": "10.1038/s44271-026-00522-8",
-      "t": "Educating minds with generative AI",
-      "d": "2026-09-14",
-      "url": "https://doi.org/10.1038/s44271-026-00522-8",
-      "author": "Laura Desiree Di Paolo et al.",
-      "tags": ["基础模型", "医学大模型"],
-      "head": ["基础模型"],
-      "ev": [],
-      "s": "nature",
-      "k": "journal",
-      "venue": "Communications psychology"
-    },
-    {
-      "id": "10.1038/s41746-026-03254-5",
-      "t": "A novel multiomics machine learning signature identifies rapid progression in clinically low risk prostate cancer",
-      "d": "2026-09-14",
-      "url": "https://doi.org/10.1038/s41746-026-03254-5",
-      "author": "Alexandra Rafeletou et al.",
-      "tags": ["肿瘤影像"],
-      "head": ["肿瘤影像"],
-      "ev": [],
-      "s": "nature",
-      "k": "journal",
-      "venue": "NPJ digital medicine"
-    },
-    {
-      "id": "10.1038/s41598-026-68191-5",
-      "t": "Scaling vision models does not consistently improve localisation-based explanation quality",
-      "d": "2026-09-14",
-      "url": "https://doi.org/10.1038/s41598-026-68191-5",
-      "author": "Mateusz Cedro et al.",
-      "tags": ["基础模型", "分割与重建"],
-      "head": [],
-      "ev": [],
-      "s": "nature",
-      "k": "journal",
-      "venue": "Scientific reports"
-    },
-    {
       "id": "10.1038/s41746-026-03187-z",
       "t": "Multi-Agent collaboration as a complementary architecture for AI-generated medical examination items",
       "d": "2026-09-14",
@@ -20275,19 +20259,6 @@
       "s": "nature",
       "k": "journal",
       "venue": "NPJ digital medicine"
-    },
-    {
-      "id": "10.1038/s41401-026-01928-0",
-      "t": "Therapeutic cancer vaccines: development, challenges, and future perspectives",
-      "d": "2026-09-14",
-      "url": "https://doi.org/10.1038/s41401-026-01928-0",
-      "author": "Di Di et al.",
-      "tags": ["肿瘤影像"],
-      "head": ["肿瘤影像"],
-      "ev": [],
-      "s": "nature",
-      "k": "journal",
-      "venue": "Acta pharmacologica Sinica"
     },
     {
       "id": "10.1038/s41591-026-04694-y",
@@ -22474,19 +22445,6 @@
       "venue": "Nature communications"
     },
     {
-      "id": "10.1038/s41746-026-03204-1",
-      "t": "Training and validation of a 12-lead ECG-based deep-learning model for myocardial infarction subtypes",
-      "d": "2026-09-14",
-      "url": "https://doi.org/10.1038/s41746-026-03204-1",
-      "author": "Tobias Zimmermann et al.",
-      "tags": ["心血管", "人机对照与协作", "分割与重建"],
-      "head": ["心血管"],
-      "ev": [],
-      "s": "nature",
-      "k": "journal",
-      "venue": "NPJ digital medicine"
-    },
-    {
       "id": "10.1038/s43856-026-02017-3",
       "t": "Predicting the unpredictable from cardiac CT by forecasting cardiovascular events through AI",
       "d": "2026-12-01",
@@ -22615,19 +22573,6 @@
       "s": "nature",
       "k": "journal",
       "venue": "Nature methods"
-    },
-    {
-      "id": "10.1038/s41408-026-01609-5",
-      "t": "REVEAL-MM: retrospective evaluation of variables in early assessment and landmark trends in multiple myeloma-a US claims-based case-control study",
-      "d": "2026-09-14",
-      "url": "https://doi.org/10.1038/s41408-026-01609-5",
-      "author": "Faith E Davies et al.",
-      "tags": [],
-      "head": [],
-      "ev": [],
-      "s": "nature",
-      "k": "journal",
-      "venue": "Blood cancer journal"
     },
     {
       "id": "10.1038/s41398-026-04459-8",
@@ -22968,6 +22913,19 @@
       "venue": "Nature genetics"
     },
     {
+      "id": "10.1038/s41467-026-79045-z",
+      "t": "Soft robotic and computational models of left atrial hemodynamics in sinus rhythm and atrial fibrillation",
+      "d": "2026-11-07",
+      "url": "https://doi.org/10.1038/s41467-026-79045-z",
+      "author": "Manisha Singh et al.",
+      "tags": ["心血管", "多模态", "神经影像"],
+      "head": ["心血管"],
+      "ev": [],
+      "s": "nature",
+      "k": "journal",
+      "venue": "Nature communications"
+    },
+    {
       "id": "10.1038/s41593-026-02526-3",
       "t": "Generative causal testing bridges data-driven models and scientific theories in language neuroscience",
       "d": "2026-12-16",
@@ -22992,6 +22950,71 @@
       "s": "nature",
       "k": "journal",
       "venue": "Nature computational science"
+    },
+    {
+      "id": "10.1038/s41467-026-80019-4",
+      "t": "Screening hospital discharge letters with scalable natural language processing flags potentially inappropriate discharge antibiotic prescriptions for review",
+      "d": "2026-12-17",
+      "url": "https://doi.org/10.1038/s41467-026-80019-4",
+      "author": "Alex Howard et al.",
+      "tags": ["基础模型", "医学大模型"],
+      "head": [],
+      "ev": [],
+      "s": "nature",
+      "k": "journal",
+      "venue": "Nature communications"
+    },
+    {
+      "id": "10.1038/s41746-026-03228-7",
+      "t": "Impact of LLM-supported patient education on patient perspectives and patient-reported outcomes: a mixed-methods systematic review",
+      "d": "2026-09-10",
+      "url": "https://doi.org/10.1038/s41746-026-03228-7",
+      "author": "Jiayi Liu et al.",
+      "tags": ["基础模型", "医学大模型"],
+      "head": ["基础模型", "医学大模型"],
+      "ev": [],
+      "s": "nature",
+      "k": "journal",
+      "venue": "NPJ digital medicine"
+    },
+    {
+      "id": "10.1038/s41746-026-03070-x",
+      "t": "RDMA: cost effective agent-driven rare disease mining from electronic health records",
+      "d": "2026-09-10",
+      "url": "https://doi.org/10.1038/s41746-026-03070-x",
+      "author": "John Wu et al.",
+      "tags": ["基础模型", "医学大模型"],
+      "head": [],
+      "ev": [],
+      "s": "nature",
+      "k": "journal",
+      "venue": "NPJ digital medicine"
+    },
+    {
+      "id": "10.1038/s41746-026-03111-5",
+      "t": "Impact of LLM assistance on physician decision-making: a multi-country randomized controlled trial",
+      "d": "2026-09-09",
+      "url": "https://doi.org/10.1038/s41746-026-03111-5",
+      "author": "Nicholas Rounding et al.",
+      "tags": ["基础模型", "人机对照与协作", "医学大模型"],
+      "head": ["基础模型", "医学大模型"],
+      "ev": ["随机试验"],
+      "s": "nature",
+      "k": "journal",
+      "venue": "NPJ digital medicine"
+    },
+    {
+      "id": "10.1038/s41746-026-03229-6",
+      "t": "A domain-specific large language model for evidence-based nursing: development and multi-method evaluation of EviNurse",
+      "d": "2026-09-09",
+      "url": "https://doi.org/10.1038/s41746-026-03229-6",
+      "author": "Junyi Ruan et al.",
+      "tags": ["基础模型", "医学大模型"],
+      "head": ["基础模型"],
+      "ev": [],
+      "s": "nature",
+      "k": "journal",
+      "venue": "NPJ digital medicine"
     },
     {
       "id": "10.1126/sciadv.adu7334",
@@ -23343,6 +23366,19 @@
       "s": "science",
       "k": "journal",
       "venue": "Science translational medicine"
+    },
+    {
+      "id": "10.1126/sciadv.aeh9050",
+      "t": "D-LSNAR: A deep learning framework for automated whole-brain single-neuron reconstruction and multiscale morphological analysis",
+      "d": "2026-12-18",
+      "url": "https://doi.org/10.1126/sciadv.aeh9050",
+      "author": "Runze Chen et al.",
+      "tags": ["分割与重建", "神经影像"],
+      "head": ["分割与重建", "神经影像"],
+      "ev": [],
+      "s": "science",
+      "k": "journal",
+      "venue": "Science advances"
     },
     {
       "id": "10.1016/j.xcrm.2024.101876",
@@ -28324,19 +28360,6 @@
       "venue": "BMJ Health & Care Informatics"
     },
     {
-      "id": "10.1016/j.landig.2026.101072",
-      "t": "Patient-facing generative artificial intelligence: interpretive influence and system-level evaluation",
-      "d": "2026-09-19",
-      "url": "https://doi.org/10.1016/j.landig.2026.101072",
-      "author": "Apurva Parikh et al.",
-      "tags": ["基础模型", "医学大模型"],
-      "head": ["基础模型", "医学大模型"],
-      "ev": [],
-      "s": "clinical",
-      "k": "journal",
-      "venue": "The Lancet Digital Health"
-    },
-    {
       "id": "10.1093/jamia/ocag130",
       "t": "A co-learning framework for maternal and pediatric pharmacotherapy knowledge gap discovery",
       "d": "2026-12-01",
@@ -29843,6 +29866,32 @@
       "s": "clinical",
       "k": "journal",
       "venue": "JAMIA"
+    },
+    {
+      "id": "10.1093/jamia/ocag216",
+      "t": "Cross-source classifier gap in medical vision-language models for chest radiography",
+      "d": "2026-12-17",
+      "url": "https://doi.org/10.1093/jamia/ocag216",
+      "author": "Panos Liatsis et al.",
+      "tags": ["基础模型", "多模态", "医学大模型"],
+      "head": ["基础模型", "多模态", "医学大模型"],
+      "ev": [],
+      "s": "clinical",
+      "k": "journal",
+      "venue": "JAMIA"
+    },
+    {
+      "id": "10.1016/j.landig.2026.101114",
+      "t": "Pharmaceutical advertising and drug recommendations by consumer-facing artificial intelligence: a controlled study",
+      "d": "2026-11-10",
+      "url": "https://doi.org/10.1016/j.landig.2026.101114",
+      "author": "Mahmud Omar et al.",
+      "tags": ["基础模型", "临床推理", "医学大模型"],
+      "head": [],
+      "ev": [],
+      "s": "clinical",
+      "k": "journal",
+      "venue": "The Lancet Digital Health"
     }
   ],
   "sources": [
@@ -30509,22 +30558,21 @@
       "evidence": "https://biomedicalimaging.org/2026/challenges/"
     }
   ],
-  "eventCheck": { "ok": true, "day": "2026-12-18" },
+  "eventCheck": { "ok": true, "day": "2026-12-19" },
   "addedIds": [
-    "10.1038/s41588-026-02837-y",
-    "10.1038/s41593-026-02526-3",
-    "10.1038/s41746-026-03198-w",
-    "10.1038/s41746-026-03206-z",
-    "10.1038/s41746-026-03505-5",
-    "10.1038/s41746-026-03543-z",
-    "10.1038/s41746-026-03679-y",
-    "10.1038/s41746-026-03714-y",
-    "10.1038/s43588-026-01101-x",
-    "10.1093/jamia/ocag213",
-    "10.1126/sciadv.aed7449",
-    "10.1126/scitranslmed.aeh6358",
-    "10.1136/bmjhci-2025-101984",
-    "10.1136/bmjhci-2026-102047"
+    "10.1016/j.landig.2026.101114",
+    "10.1038/s41467-026-79045-z",
+    "10.1038/s41467-026-80019-4",
+    "10.1038/s41746-026-03070-x",
+    "10.1038/s41746-026-03111-5",
+    "10.1038/s41746-026-03228-7",
+    "10.1038/s41746-026-03229-6",
+    "10.1038/s41746-026-03703-1",
+    "10.1038/s41746-026-03708-w",
+    "10.1093/jamia/ocag216",
+    "10.1126/sciadv.aeh9050",
+    "10.1148/radiol.261741",
+    "10.1148/radiol.263203"
   ],
   "datasets": {
     "classic": [
@@ -30890,6 +30938,56 @@
       }
     ],
     "recent": [
+      {
+        "name": "Spatial navigation and mental simulation of familiar and novel routes",
+        "url": "https://openneuro.org/datasets/ds009235/versions/1.0.1",
+        "source": "OpenNeuro",
+        "access": "open",
+        "modality": ["MRI"],
+        "date": "2026-12-18",
+        "version": "1.0.1",
+        "dateKind": "version"
+      },
+      {
+        "name": "Simultaneous smartwatch and 12-lead electrocardiograms from healthy adults at rest before and after exercise",
+        "url": "https://physionet.org/content/smartwatch-and-12-lead-ecg/1.0.0/",
+        "source": "PhysioNet",
+        "access": "open",
+        "modality": ["ECG"],
+        "date": "2026-12-18",
+        "version": "1.0.0",
+        "dateKind": "version"
+      },
+      {
+        "name": "NEW-HOPE-TBI Test Upload",
+        "url": "https://openneuro.org/datasets/ds009237/versions/1.0.0",
+        "source": "OpenNeuro",
+        "access": "open",
+        "modality": ["MRI"],
+        "date": "2026-12-18",
+        "version": "1.0.0",
+        "dateKind": "version"
+      },
+      {
+        "name": "MCDW-pCASL perfusion and BBB water exchange maps (CBF, ATT, kw, Ew, PSw) in young and older adults",
+        "url": "https://openneuro.org/datasets/ds009238/versions/1.0.0",
+        "source": "OpenNeuro",
+        "access": "open",
+        "modality": ["MRI"],
+        "date": "2026-12-18",
+        "version": "1.0.0",
+        "dateKind": "version"
+      },
+      {
+        "name": "ATR-MP2RAGE: complex MP2RAGE at 0.9 and 0.6 mm with several protocols",
+        "url": "https://openneuro.org/datasets/ds009211/versions/1.1.0",
+        "source": "OpenNeuro",
+        "access": "open",
+        "modality": ["MRI"],
+        "date": "2026-12-18",
+        "version": "1.1.0",
+        "dateKind": "version"
+      },
       {
         "name": "Memory Precision and Feature Binding During Color and Spatial Source Retrieval",
         "url": "https://openneuro.org/datasets/ds009228/versions/1.0.0",
@@ -32452,10 +32550,10 @@
       }
     ],
     "status": {
-      "PhysioNet": { "ok": true, "day": "2026-12-18" },
-      "Harvard Dataverse": { "ok": true, "day": "2026-12-18" },
-      "TCIA": { "ok": true, "day": "2026-12-18" },
-      "OpenNeuro": { "ok": true, "day": "2026-12-18" }
+      "PhysioNet": { "ok": true, "day": "2026-12-19" },
+      "Harvard Dataverse": { "ok": true, "day": "2026-12-19" },
+      "TCIA": { "ok": true, "day": "2026-12-19" },
+      "OpenNeuro": { "ok": true, "day": "2026-12-19" }
     }
   },
   "conferenceEvents": {
@@ -32628,7 +32726,7 @@
         "conf": "CVPR",
         "year": 2026,
         "kind": "workshop",
-        "checked": "2026-12-18",
+        "checked": "2026-12-19",
         "ok": true,
         "rows": [
           {
@@ -32717,7 +32815,7 @@
         "conf": "CVPR",
         "year": 2026,
         "kind": "challenge",
-        "checked": "2026-12-18",
+        "checked": "2026-12-19",
         "ok": true,
         "rows": []
       },
@@ -32889,7 +32987,7 @@
         "conf": "ECCV",
         "year": 2026,
         "kind": "workshop",
-        "checked": "2026-12-18",
+        "checked": "2026-12-19",
         "ok": true,
         "rows": [
           {
@@ -32978,7 +33076,7 @@
         "conf": "ECCV",
         "year": 2026,
         "kind": "challenge",
-        "checked": "2026-12-18",
+        "checked": "2026-12-19",
         "ok": true,
         "rows": []
       },
@@ -33182,7 +33280,7 @@
         "conf": "NeurIPS",
         "year": 2026,
         "kind": "workshop",
-        "checked": "2026-12-18",
+        "checked": "2026-12-19",
         "ok": true,
         "rows": [
           {
@@ -33221,7 +33319,7 @@
         "conf": "NeurIPS",
         "year": 2026,
         "kind": "challenge",
-        "checked": "2026-12-18",
+        "checked": "2026-12-19",
         "ok": true,
         "rows": []
       },
@@ -33283,7 +33381,7 @@
         "conf": "ICML",
         "year": 2026,
         "kind": "workshop",
-        "checked": "2026-12-18",
+        "checked": "2026-12-19",
         "ok": true,
         "rows": [
           {
@@ -33312,7 +33410,7 @@
         "conf": "ICML",
         "year": 2026,
         "kind": "challenge",
-        "checked": "2026-12-18",
+        "checked": "2026-12-19",
         "ok": true,
         "rows": []
       },
@@ -33404,7 +33502,7 @@
         "conf": "ICLR",
         "year": 2026,
         "kind": "workshop",
-        "checked": "2026-12-18",
+        "checked": "2026-12-19",
         "ok": true,
         "rows": [
           {
@@ -33443,7 +33541,7 @@
         "conf": "ICLR",
         "year": 2026,
         "kind": "challenge",
-        "checked": "2026-12-18",
+        "checked": "2026-12-19",
         "ok": true,
         "rows": []
       },
@@ -33529,7 +33627,7 @@
         "conf": "AAAI",
         "year": 2026,
         "kind": "workshop",
-        "checked": "2026-12-18",
+        "checked": "2026-12-19",
         "ok": true,
         "rows": [
           {
@@ -33598,7 +33696,7 @@
         "conf": "AAAI",
         "year": 2027,
         "kind": "workshop",
-        "checked": "2026-12-18",
+        "checked": "2026-12-19",
         "ok": true,
         "rows": [
           {
@@ -35653,7 +35751,7 @@
         "conf": "MICCAI",
         "year": 2026,
         "kind": "workshop",
-        "checked": "2026-12-18",
+        "checked": "2026-12-19",
         "ok": true,
         "rows": [
           {
@@ -36300,7 +36398,7 @@
         "conf": "MICCAI",
         "year": 2026,
         "kind": "challenge",
-        "checked": "2026-12-18",
+        "checked": "2026-12-19",
         "ok": true,
         "rows": [
           {
