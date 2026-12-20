@@ -1,36 +1,36 @@
 {
-  "day": "2026-12-19",
-  "fetched": "2026-12-19T06:39:12+00:00",
+  "day": "2026-12-20",
+  "fetched": "2026-12-20T06:23:06+00:00",
   "coverage": {
-    "ryai": { "ok": true, "checked": "2026-12-19", "count": 16 },
-    "ecm": { "ok": true, "checked": "2026-12-19", "count": 5 },
-    "ldh": { "ok": true, "checked": "2026-12-19", "count": 13 },
-    "npj": { "ok": true, "checked": "2026-12-19", "count": 53 },
-    "nbme": { "ok": true, "checked": "2026-12-19", "count": 2 },
-    "nm": { "ok": true, "checked": "2026-12-19", "count": 8 },
-    "media": { "ok": true, "checked": "2026-12-19", "count": 7 },
-    "tmi": { "ok": true, "checked": "2026-12-19", "count": 9 },
-    "rad": { "ok": true, "checked": "2026-12-19", "count": 5 },
-    "cvpr": { "ok": true, "checked": "2026-12-19", "count": 88 },
-    "miccai": { "ok": true, "checked": "2026-12-19", "count": 664 },
-    "icml": { "ok": true, "checked": "2026-12-19", "count": 49 },
-    "iclr": { "ok": true, "checked": "2026-12-19", "count": 43 },
-    "neurips": { "ok": true, "checked": "2026-12-19", "count": 117 },
-    "iccv": { "ok": true, "checked": "2026-12-19", "count": 45 },
-    "reason": { "ok": true, "checked": "2026-12-19", "count": 7 },
-    "clinic": { "ok": true, "checked": "2026-12-19", "count": 19 },
-    "nature": { "ok": true, "checked": "2026-12-19", "count": 721 },
-    "science": { "ok": true, "checked": "2026-12-19", "count": 28 },
-    "cell": { "ok": true, "checked": "2026-12-19", "count": 87 },
-    "clinical": { "ok": true, "checked": "2026-12-19", "count": 424 }
+    "ryai": { "ok": true, "checked": "2026-12-20", "count": 16 },
+    "ecm": { "ok": true, "checked": "2026-12-20", "count": 5 },
+    "ldh": { "ok": true, "checked": "2026-12-20", "count": 13 },
+    "npj": { "ok": true, "checked": "2026-12-20", "count": 55 },
+    "nbme": { "ok": true, "checked": "2026-12-20", "count": 2 },
+    "nm": { "ok": true, "checked": "2026-12-20", "count": 8 },
+    "media": { "ok": true, "checked": "2026-12-20", "count": 7 },
+    "tmi": { "ok": true, "checked": "2026-12-20", "count": 9 },
+    "rad": { "ok": true, "checked": "2026-12-20", "count": 5 },
+    "cvpr": { "ok": true, "checked": "2026-12-20", "count": 88 },
+    "miccai": { "ok": true, "checked": "2026-12-20", "count": 664 },
+    "icml": { "ok": true, "checked": "2026-12-20", "count": 49 },
+    "iclr": { "ok": true, "checked": "2026-12-20", "count": 43 },
+    "neurips": { "ok": true, "checked": "2026-12-20", "count": 117 },
+    "iccv": { "ok": true, "checked": "2026-12-20", "count": 45 },
+    "reason": { "ok": true, "checked": "2026-12-20", "count": 7 },
+    "clinic": { "ok": true, "checked": "2026-12-20", "count": 19 },
+    "nature": { "ok": true, "checked": "2026-12-20", "count": 721 },
+    "science": { "ok": true, "checked": "2026-12-20", "count": 28 },
+    "cell": { "ok": true, "checked": "2026-12-20", "count": 88 },
+    "clinical": { "ok": true, "checked": "2026-12-20", "count": 423 }
   },
   "papers": [
     {
-      "id": "10.1148/ryai.260131",
-      "t": "Deep Learning Analysis of Dual-Modality US Videos for the Characterization of Superficial Lymphadenopathy",
+      "id": "10.1148/ryai.260538",
+      "t": "TRAM-AI: A Framework for Transparency in Reporting of Medical Imaging Datasets for Artificial Intelligence Development",
       "d": "2026-11-01",
-      "url": "https://doi.org/10.1148/ryai.260131",
-      "author": "Yangyang Zhu et al.",
+      "url": "https://doi.org/10.1148/ryai.260538",
+      "author": "Kartik Bose et al.",
       "tags": [],
       "head": [],
       "ev": [],
@@ -38,11 +38,11 @@
       "k": "journal"
     },
     {
-      "id": "10.1148/ryai.260538",
-      "t": "TRAM-AI: A Framework for Transparency in Reporting of Medical Imaging Datasets for Artificial Intelligence Development",
+      "id": "10.1148/ryai.260131",
+      "t": "Deep Learning Analysis of Dual-Modality US Videos for the Characterization of Superficial Lymphadenopathy",
       "d": "2026-11-01",
-      "url": "https://doi.org/10.1148/ryai.260538",
-      "author": "Kartik Bose et al.",
+      "url": "https://doi.org/10.1148/ryai.260131",
+      "author": "Yangyang Zhu et al.",
       "tags": [],
       "head": [],
       "ev": [],
@@ -98,18 +98,6 @@
       "k": "journal"
     },
     {
-      "id": "10.1148/ryai.260161",
-      "t": "Interpretable Deep Learning for Opportunistic Screening of Left Ventricular Dysfunction Using Chest Radiographs",
-      "d": "2026-11-01",
-      "url": "https://doi.org/10.1148/ryai.260161",
-      "author": "Sowon Jang et al.",
-      "tags": ["心血管"],
-      "head": ["心血管"],
-      "ev": [],
-      "s": "ryai",
-      "k": "journal"
-    },
-    {
       "id": "10.1148/ryai.251134",
       "t": "ARNAI: Artifact Removal Network Based on Autoencoding and Inpainting for Robust Spinal Image Segmentation and Measurement",
       "d": "2026-11-01",
@@ -117,6 +105,18 @@
       "author": "Sang-Jin Park et al.",
       "tags": ["分割与重建"],
       "head": ["分割与重建"],
+      "ev": [],
+      "s": "ryai",
+      "k": "journal"
+    },
+    {
+      "id": "10.1148/ryai.260161",
+      "t": "Interpretable Deep Learning for Opportunistic Screening of Left Ventricular Dysfunction Using Chest Radiographs",
+      "d": "2026-11-01",
+      "url": "https://doi.org/10.1148/ryai.260161",
+      "author": "Sowon Jang et al.",
+      "tags": ["心血管"],
+      "head": ["心血管"],
       "ev": [],
       "s": "ryai",
       "k": "journal"
@@ -134,11 +134,11 @@
       "k": "journal"
     },
     {
-      "id": "10.1148/ryai.261158",
-      "t": "Modular Automation in Radiology: Multiagent BT-RADS Classification",
+      "id": "10.1148/ryai.260357",
+      "t": "Anatomy-informed CT Spatial Phenotype Associated with Extrapancreatic Perineural Invasion in Resected Pancreatic Ductal Adenocarcinoma",
       "d": "2026-11-01",
-      "url": "https://doi.org/10.1148/ryai.261158",
-      "author": "Shahriar Faghani et al.",
+      "url": "https://doi.org/10.1148/ryai.260357",
+      "author": "Chengwei Chen et al.",
       "tags": [],
       "head": [],
       "ev": [],
@@ -146,11 +146,11 @@
       "k": "journal"
     },
     {
-      "id": "10.1148/ryai.260357",
-      "t": "Anatomy-informed CT Spatial Phenotype Associated with Extrapancreatic Perineural Invasion in Resected Pancreatic Ductal Adenocarcinoma",
+      "id": "10.1148/ryai.261158",
+      "t": "Modular Automation in Radiology: Multiagent BT-RADS Classification",
       "d": "2026-11-01",
-      "url": "https://doi.org/10.1148/ryai.260357",
-      "author": "Chengwei Chen et al.",
+      "url": "https://doi.org/10.1148/ryai.261158",
+      "author": "Shahriar Faghani et al.",
       "tags": [],
       "head": [],
       "ev": [],
@@ -170,18 +170,6 @@
       "k": "journal"
     },
     {
-      "id": "10.1148/ryai.260515",
-      "t": "Comparative Performance of Federated and Centralized Learning for Brain Tumor Classification and Segmentation",
-      "d": "2026-11-01",
-      "url": "https://doi.org/10.1148/ryai.260515",
-      "author": "Anish Narayan et al.",
-      "tags": ["分割与重建", "肿瘤影像", "神经影像"],
-      "head": ["分割与重建", "肿瘤影像", "神经影像"],
-      "ev": [],
-      "s": "ryai",
-      "k": "journal"
-    },
-    {
       "id": "10.1148/ryai.260591",
       "t": "Automation Bias and Deskilling in Radiology AI: A Confidence-stratified Triage Model for Workflow Integration",
       "d": "2026-11-01",
@@ -189,6 +177,18 @@
       "author": "Nalan Karunanayake et al.",
       "tags": [],
       "head": [],
+      "ev": [],
+      "s": "ryai",
+      "k": "journal"
+    },
+    {
+      "id": "10.1148/ryai.260515",
+      "t": "Comparative Performance of Federated and Centralized Learning for Brain Tumor Classification and Segmentation",
+      "d": "2026-11-01",
+      "url": "https://doi.org/10.1148/ryai.260515",
+      "author": "Anish Narayan et al.",
+      "tags": ["分割与重建", "肿瘤影像", "神经影像"],
+      "head": ["分割与重建", "肿瘤影像", "神经影像"],
       "ev": [],
       "s": "ryai",
       "k": "journal"
@@ -223,7 +223,7 @@
       "d": "2026-12",
       "url": "https://doi.org/10.1016/j.eclinm.2026.104393",
       "author": "Stelios Hadjidimitriou et al.",
-      "tags": ["纵向预测"],
+      "tags": ["纵向预测", "临床推理", "多模态"],
       "head": ["纵向预测"],
       "ev": [],
       "s": "ecm",
@@ -247,7 +247,7 @@
       "d": "2026-12",
       "url": "https://doi.org/10.1016/j.eclinm.2026.104387",
       "author": "Xianmeng Chen et al.",
-      "tags": ["基础模型", "多模态"],
+      "tags": ["基础模型", "多模态", "肿瘤影像", "医学大模型"],
       "head": ["基础模型", "多模态"],
       "ev": [],
       "s": "ecm",
@@ -431,6 +431,30 @@
       "head": [],
       "ev": [],
       "s": "ldh",
+      "k": "journal"
+    },
+    {
+      "id": "10.1038/s41746-026-03741-9",
+      "t": "Airports and AI disruption in healthcare",
+      "d": "2026-12-19",
+      "url": "https://doi.org/10.1038/s41746-026-03741-9",
+      "author": "Avi Goldfarb",
+      "tags": ["肿瘤影像"],
+      "head": [],
+      "ev": [],
+      "s": "npj",
+      "k": "journal"
+    },
+    {
+      "id": "10.1038/s41746-026-03521-5",
+      "t": "BRIEF: brain-inspired network connection search with extensive temporal feature fusion enhances disease classification",
+      "d": "2026-12-19",
+      "url": "https://doi.org/10.1038/s41746-026-03521-5",
+      "author": "Xiangxiang Cui et al.",
+      "tags": ["神经影像"],
+      "head": ["神经影像"],
+      "ev": [],
+      "s": "npj",
       "k": "journal"
     },
     {
@@ -13826,19 +13850,6 @@
       "k": "workshop"
     },
     {
-      "id": "10.1038/s41746-024-01366-4",
-      "t": "Probabilistic medical predictions of large language models",
-      "d": "2024-12-19",
-      "url": "https://doi.org/10.1038/s41746-024-01366-4",
-      "author": "Bowen Gu et al.",
-      "tags": ["基础模型", "医学大模型"],
-      "head": ["基础模型", "医学大模型"],
-      "ev": [],
-      "s": "nature",
-      "k": "journal",
-      "venue": "NPJ digital medicine"
-    },
-    {
       "id": "10.1038/s41746-024-01399-9",
       "t": "Ethical data acquisition for LLMs and AI algorithms in healthcare",
       "d": "2024-12-24",
@@ -20885,19 +20896,6 @@
       "venue": "NPJ precision oncology"
     },
     {
-      "id": "10.1038/s41467-026-77642-6",
-      "t": "Multimodal data-driven clustering analysis of heart failure patients identifies two distinct patterns of heart failure with preserved ejection fraction: Results from the PACIFIC-PRESERVED study",
-      "d": "2026-09-15",
-      "url": "https://doi.org/10.1038/s41467-026-77642-6",
-      "author": "Jean-Sébastien Hulot et al.",
-      "tags": ["心血管", "多模态"],
-      "head": ["心血管", "多模态"],
-      "ev": [],
-      "s": "nature",
-      "k": "journal",
-      "venue": "Nature communications"
-    },
-    {
       "id": "10.1038/s41698-026-01733-2",
       "t": "Skill-guided agentic reasoning enables longitudinal synthesis of myeloma records at expert-level concordance",
       "d": "2026-10-14",
@@ -23017,6 +23015,32 @@
       "venue": "NPJ digital medicine"
     },
     {
+      "id": "10.1038/s41415-026-0088-7",
+      "t": "Fluency is not safety: the case for clinical assurance of large language models in dentistry",
+      "d": "2026-12-18",
+      "url": "https://doi.org/10.1038/s41415-026-0088-7",
+      "author": "Carlos Fernando Mourão et al.",
+      "tags": ["基础模型", "临床推理", "医学大模型"],
+      "head": ["基础模型", "医学大模型"],
+      "ev": [],
+      "s": "nature",
+      "k": "journal",
+      "venue": "British dental journal"
+    },
+    {
+      "id": "10.1038/s41415-026-0339-7",
+      "t": "The TPD will see you now: a pilot study assessing the feasibility of a 24/7 chatbot to support medical and dental training",
+      "d": "2026-12-18",
+      "url": "https://doi.org/10.1038/s41415-026-0339-7",
+      "author": "Vahé Cooper et al.",
+      "tags": ["基础模型", "医学大模型"],
+      "head": [],
+      "ev": [],
+      "s": "nature",
+      "k": "journal",
+      "venue": "British dental journal"
+    },
+    {
       "id": "10.1126/sciadv.adu7334",
       "t": "Systematic high-throughput evaluation reveals FrCas9's superior specificity and efficiency for therapeutic genome editing",
       "d": "2025-03-26",
@@ -23379,19 +23403,6 @@
       "s": "science",
       "k": "journal",
       "venue": "Science advances"
-    },
-    {
-      "id": "10.1016/j.xcrm.2024.101876",
-      "t": "Enhancing AI reliability: A foundation model with uncertainty estimation for optical coherence tomography-based retinal disease diagnosis",
-      "d": "2024-12-19",
-      "url": "https://doi.org/10.1016/j.xcrm.2024.101876",
-      "author": "Yuanyuan Peng et al.",
-      "tags": ["基础模型", "医学大模型"],
-      "head": ["基础模型"],
-      "ev": [],
-      "s": "cell",
-      "k": "journal",
-      "venue": "Cell reports. Medicine"
     },
     {
       "id": "10.1016/j.xcrm.2025.101988",
@@ -24512,6 +24523,32 @@
       "venue": "STAR protocols"
     },
     {
+      "id": "10.1016/j.isci.2026.118480",
+      "t": "Process knowledge graph-constrained transformer for explainable fault diagnosis from industrial sensor data",
+      "d": "2026-12-09",
+      "url": "https://doi.org/10.1016/j.isci.2026.118480",
+      "author": "He Wang et al.",
+      "tags": [],
+      "head": [],
+      "ev": [],
+      "s": "cell",
+      "k": "journal",
+      "venue": "iScience"
+    },
+    {
+      "id": "10.1016/j.isci.2026.118420",
+      "t": "Vision-language models in digital pathology: A systematic review of their applications and limitations",
+      "d": "2026-12-07",
+      "url": "https://doi.org/10.1016/j.isci.2026.118420",
+      "author": "Soogyeong Shin et al.",
+      "tags": ["基础模型", "多模态", "医学大模型"],
+      "head": ["基础模型", "多模态"],
+      "ev": [],
+      "s": "cell",
+      "k": "journal",
+      "venue": "iScience"
+    },
+    {
       "id": "10.1093/jamia/ocae254",
       "t": "Large language model uncertainty proxies: discrimination and calibration for medical diagnosis and treatment",
       "d": "2025-01-01",
@@ -24692,19 +24729,6 @@
       "s": "clinical",
       "k": "journal",
       "venue": "JAMIA"
-    },
-    {
-      "id": "10.1136/bmj-2024-081948",
-      "t": "Age against the machine-susceptibility of large language models to cognitive impairment: cross sectional analysis",
-      "d": "2024-12-19",
-      "url": "https://doi.org/10.1136/bmj-2024-081948",
-      "author": "Roy Dayan et al.",
-      "tags": ["基础模型", "医学大模型"],
-      "head": ["基础模型"],
-      "ev": [],
-      "s": "clinical",
-      "k": "journal",
-      "venue": "The BMJ"
     },
     {
       "id": "10.1093/jamia/ocae302",
@@ -28295,32 +28319,6 @@
       "venue": "JAMIA"
     },
     {
-      "id": "10.1161/cir.0000000000001463",
-      "t": "State of Cardiovascular Disease and Stroke in Hispanic/Latino Adults in the United States: A Scientific Statement From the American Heart Association",
-      "d": "2026-09-15",
-      "url": "https://doi.org/10.1161/cir.0000000000001463",
-      "author": "Johanna Contreras et al.",
-      "tags": ["心血管", "神经影像"],
-      "head": ["心血管", "神经影像"],
-      "ev": [],
-      "s": "clinical",
-      "k": "journal",
-      "venue": "Circulation"
-    },
-    {
-      "id": "10.1371/journal.pmed.1004965",
-      "t": "Predicting resistance to fluoroquinolones among patients with rifampicin-resistant tuberculosis: A cross-country validation study",
-      "d": "2026-09-15",
-      "url": "https://doi.org/10.1371/journal.pmed.1004965",
-      "author": "Tianfang Shao et al.",
-      "tags": ["临床推理"],
-      "head": [],
-      "ev": [],
-      "s": "clinical",
-      "k": "journal",
-      "venue": "PLOS Medicine"
-    },
-    {
       "id": "10.1001/jamanetworkopen.2026.34214",
       "t": "Monitoring Changes in Clinical Trial Primary Outcomes Using Large Language Models",
       "d": "2026-09-01",
@@ -30558,21 +30556,14 @@
       "evidence": "https://biomedicalimaging.org/2026/challenges/"
     }
   ],
-  "eventCheck": { "ok": true, "day": "2026-12-19" },
+  "eventCheck": { "ok": true, "day": "2026-12-20" },
   "addedIds": [
-    "10.1016/j.landig.2026.101114",
-    "10.1038/s41467-026-79045-z",
-    "10.1038/s41467-026-80019-4",
-    "10.1038/s41746-026-03070-x",
-    "10.1038/s41746-026-03111-5",
-    "10.1038/s41746-026-03228-7",
-    "10.1038/s41746-026-03229-6",
-    "10.1038/s41746-026-03703-1",
-    "10.1038/s41746-026-03708-w",
-    "10.1093/jamia/ocag216",
-    "10.1126/sciadv.aeh9050",
-    "10.1148/radiol.261741",
-    "10.1148/radiol.263203"
+    "10.1016/j.isci.2026.118420",
+    "10.1016/j.isci.2026.118480",
+    "10.1038/s41415-026-0088-7",
+    "10.1038/s41415-026-0339-7",
+    "10.1038/s41746-026-03521-5",
+    "10.1038/s41746-026-03741-9"
   ],
   "datasets": {
     "classic": [
@@ -32537,23 +32528,13 @@
         "date": "2025-12-23",
         "version": "1",
         "dateKind": "version"
-      },
-      {
-        "name": "The Brain Tumor Segmentation in Pediatric Magnetic Resonance Imaging (BraTS-PEDs)",
-        "url": "https://www.cancerimagingarchive.net/collection/brats-peds/",
-        "source": "TCIA",
-        "access": "verify",
-        "modality": ["MRI", "EHR"],
-        "date": "2025-12-19",
-        "version": "1",
-        "dateKind": "version"
       }
     ],
     "status": {
-      "PhysioNet": { "ok": true, "day": "2026-12-19" },
-      "Harvard Dataverse": { "ok": true, "day": "2026-12-19" },
-      "TCIA": { "ok": true, "day": "2026-12-19" },
-      "OpenNeuro": { "ok": true, "day": "2026-12-19" }
+      "PhysioNet": { "ok": true, "day": "2026-12-20" },
+      "Harvard Dataverse": { "ok": true, "day": "2026-12-20" },
+      "TCIA": { "ok": true, "day": "2026-12-20" },
+      "OpenNeuro": { "ok": true, "day": "2026-12-20" }
     }
   },
   "conferenceEvents": {
@@ -32726,7 +32707,7 @@
         "conf": "CVPR",
         "year": 2026,
         "kind": "workshop",
-        "checked": "2026-12-19",
+        "checked": "2026-12-20",
         "ok": true,
         "rows": [
           {
@@ -32815,7 +32796,7 @@
         "conf": "CVPR",
         "year": 2026,
         "kind": "challenge",
-        "checked": "2026-12-19",
+        "checked": "2026-12-20",
         "ok": true,
         "rows": []
       },
@@ -32987,7 +32968,7 @@
         "conf": "ECCV",
         "year": 2026,
         "kind": "workshop",
-        "checked": "2026-12-19",
+        "checked": "2026-12-20",
         "ok": true,
         "rows": [
           {
@@ -33076,7 +33057,7 @@
         "conf": "ECCV",
         "year": 2026,
         "kind": "challenge",
-        "checked": "2026-12-19",
+        "checked": "2026-12-20",
         "ok": true,
         "rows": []
       },
@@ -33280,7 +33261,7 @@
         "conf": "NeurIPS",
         "year": 2026,
         "kind": "workshop",
-        "checked": "2026-12-19",
+        "checked": "2026-12-20",
         "ok": true,
         "rows": [
           {
@@ -33319,7 +33300,7 @@
         "conf": "NeurIPS",
         "year": 2026,
         "kind": "challenge",
-        "checked": "2026-12-19",
+        "checked": "2026-12-20",
         "ok": true,
         "rows": []
       },
@@ -33381,7 +33362,7 @@
         "conf": "ICML",
         "year": 2026,
         "kind": "workshop",
-        "checked": "2026-12-19",
+        "checked": "2026-12-20",
         "ok": true,
         "rows": [
           {
@@ -33410,7 +33391,7 @@
         "conf": "ICML",
         "year": 2026,
         "kind": "challenge",
-        "checked": "2026-12-19",
+        "checked": "2026-12-20",
         "ok": true,
         "rows": []
       },
@@ -33502,7 +33483,7 @@
         "conf": "ICLR",
         "year": 2026,
         "kind": "workshop",
-        "checked": "2026-12-19",
+        "checked": "2026-12-20",
         "ok": true,
         "rows": [
           {
@@ -33541,7 +33522,7 @@
         "conf": "ICLR",
         "year": 2026,
         "kind": "challenge",
-        "checked": "2026-12-19",
+        "checked": "2026-12-20",
         "ok": true,
         "rows": []
       },
@@ -33627,7 +33608,7 @@
         "conf": "AAAI",
         "year": 2026,
         "kind": "workshop",
-        "checked": "2026-12-19",
+        "checked": "2026-12-20",
         "ok": true,
         "rows": [
           {
@@ -33696,7 +33677,7 @@
         "conf": "AAAI",
         "year": 2027,
         "kind": "workshop",
-        "checked": "2026-12-19",
+        "checked": "2026-12-20",
         "ok": true,
         "rows": [
           {
@@ -35751,7 +35732,7 @@
         "conf": "MICCAI",
         "year": 2026,
         "kind": "workshop",
-        "checked": "2026-12-19",
+        "checked": "2026-12-20",
         "ok": true,
         "rows": [
           {
@@ -36398,7 +36379,7 @@
         "conf": "MICCAI",
         "year": 2026,
         "kind": "challenge",
-        "checked": "2026-12-19",
+        "checked": "2026-12-20",
         "ok": true,
         "rows": [
           {
