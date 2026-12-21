@@ -1,36 +1,36 @@
 {
-  "day": "2026-12-20",
-  "fetched": "2026-12-20T06:23:06+00:00",
+  "day": "2026-12-21",
+  "fetched": "2026-12-21T06:46:51+00:00",
   "coverage": {
-    "ryai": { "ok": true, "checked": "2026-12-20", "count": 16 },
-    "ecm": { "ok": true, "checked": "2026-12-20", "count": 5 },
-    "ldh": { "ok": true, "checked": "2026-12-20", "count": 13 },
-    "npj": { "ok": true, "checked": "2026-12-20", "count": 55 },
-    "nbme": { "ok": true, "checked": "2026-12-20", "count": 2 },
-    "nm": { "ok": true, "checked": "2026-12-20", "count": 8 },
-    "media": { "ok": true, "checked": "2026-12-20", "count": 7 },
-    "tmi": { "ok": true, "checked": "2026-12-20", "count": 9 },
-    "rad": { "ok": true, "checked": "2026-12-20", "count": 5 },
-    "cvpr": { "ok": true, "checked": "2026-12-20", "count": 88 },
-    "miccai": { "ok": true, "checked": "2026-12-20", "count": 664 },
-    "icml": { "ok": true, "checked": "2026-12-20", "count": 49 },
-    "iclr": { "ok": true, "checked": "2026-12-20", "count": 43 },
-    "neurips": { "ok": true, "checked": "2026-12-20", "count": 117 },
-    "iccv": { "ok": true, "checked": "2026-12-20", "count": 45 },
-    "reason": { "ok": true, "checked": "2026-12-20", "count": 7 },
-    "clinic": { "ok": true, "checked": "2026-12-20", "count": 19 },
-    "nature": { "ok": true, "checked": "2026-12-20", "count": 721 },
-    "science": { "ok": true, "checked": "2026-12-20", "count": 28 },
-    "cell": { "ok": true, "checked": "2026-12-20", "count": 88 },
-    "clinical": { "ok": true, "checked": "2026-12-20", "count": 423 }
+    "ryai": { "ok": true, "checked": "2026-12-21", "count": 16 },
+    "ecm": { "ok": true, "checked": "2026-12-21", "count": 5 },
+    "ldh": { "ok": true, "checked": "2026-12-21", "count": 13 },
+    "npj": { "ok": true, "checked": "2026-12-21", "count": 56 },
+    "nbme": { "ok": true, "checked": "2026-12-21", "count": 2 },
+    "nm": { "ok": true, "checked": "2026-12-21", "count": 8 },
+    "media": { "ok": true, "checked": "2026-12-21", "count": 7 },
+    "tmi": { "ok": true, "checked": "2026-12-21", "count": 9 },
+    "rad": { "ok": true, "checked": "2026-12-21", "count": 5 },
+    "cvpr": { "ok": true, "checked": "2026-12-21", "count": 88 },
+    "miccai": { "ok": true, "checked": "2026-12-21", "count": 664 },
+    "icml": { "ok": true, "checked": "2026-12-21", "count": 49 },
+    "iclr": { "ok": true, "checked": "2026-12-21", "count": 43 },
+    "neurips": { "ok": true, "checked": "2026-12-21", "count": 117 },
+    "iccv": { "ok": true, "checked": "2026-12-21", "count": 45 },
+    "reason": { "ok": true, "checked": "2026-12-21", "count": 7 },
+    "clinic": { "ok": true, "checked": "2026-12-21", "count": 19 },
+    "nature": { "ok": true, "checked": "2026-12-21", "count": 714 },
+    "science": { "ok": true, "checked": "2026-12-21", "count": 28 },
+    "cell": { "ok": true, "checked": "2026-12-21", "count": 87 },
+    "clinical": { "ok": true, "checked": "2026-12-21", "count": 423 }
   },
   "papers": [
     {
-      "id": "10.1148/ryai.260538",
-      "t": "TRAM-AI: A Framework for Transparency in Reporting of Medical Imaging Datasets for Artificial Intelligence Development",
+      "id": "10.1148/ryai.260131",
+      "t": "Deep Learning Analysis of Dual-Modality US Videos for the Characterization of Superficial Lymphadenopathy",
       "d": "2026-11-01",
-      "url": "https://doi.org/10.1148/ryai.260538",
-      "author": "Kartik Bose et al.",
+      "url": "https://doi.org/10.1148/ryai.260131",
+      "author": "Yangyang Zhu et al.",
       "tags": [],
       "head": [],
       "ev": [],
@@ -38,11 +38,11 @@
       "k": "journal"
     },
     {
-      "id": "10.1148/ryai.260131",
-      "t": "Deep Learning Analysis of Dual-Modality US Videos for the Characterization of Superficial Lymphadenopathy",
+      "id": "10.1148/ryai.260538",
+      "t": "TRAM-AI: A Framework for Transparency in Reporting of Medical Imaging Datasets for Artificial Intelligence Development",
       "d": "2026-11-01",
-      "url": "https://doi.org/10.1148/ryai.260131",
-      "author": "Yangyang Zhu et al.",
+      "url": "https://doi.org/10.1148/ryai.260538",
+      "author": "Kartik Bose et al.",
       "tags": [],
       "head": [],
       "ev": [],
@@ -431,6 +431,18 @@
       "head": [],
       "ev": [],
       "s": "ldh",
+      "k": "journal"
+    },
+    {
+      "id": "10.1038/s41746-026-03083-6",
+      "t": "Evaluating scaffolding-oriented multi-agent large language model system for clinical interview training",
+      "d": "2026-12-20",
+      "url": "https://doi.org/10.1038/s41746-026-03083-6",
+      "author": "Luming Yang et al.",
+      "tags": ["基础模型", "医学大模型"],
+      "head": ["基础模型", "医学大模型"],
+      "ev": [],
+      "s": "npj",
       "k": "journal"
     },
     {
@@ -20311,19 +20323,6 @@
       "venue": "Nature medicine"
     },
     {
-      "id": "10.1038/s41377-026-02417-z",
-      "t": "Hyperspectral dual-comb compressive ghost imaging with deep learning reconstruction",
-      "d": "2026-09-16",
-      "url": "https://doi.org/10.1038/s41377-026-02417-z",
-      "author": "Myoung-Gyun Suh et al.",
-      "tags": ["分割与重建"],
-      "head": ["分割与重建"],
-      "ev": [],
-      "s": "nature",
-      "k": "journal",
-      "venue": "Light, science & applications"
-    },
-    {
       "id": "10.1038/s41591-026-04609-x",
       "t": "On-premise medical AI agents for reliable clinical decision-making",
       "d": "2026-09-15",
@@ -20331,84 +20330,6 @@
       "author": "Li Zhang et al.",
       "tags": ["基础模型", "临床推理", "医学大模型"],
       "head": ["临床推理"],
-      "ev": [],
-      "s": "nature",
-      "k": "journal",
-      "venue": "Nature medicine"
-    },
-    {
-      "id": "10.1038/s44386-026-00073-2",
-      "t": "Harnessing snake venom cardiotoxins for antimicrobial peptide discovery",
-      "d": "2026-09-16",
-      "url": "https://doi.org/10.1038/s44386-026-00073-2",
-      "author": "Bruno Mendes et al.",
-      "tags": [],
-      "head": [],
-      "ev": [],
-      "s": "nature",
-      "k": "journal",
-      "venue": "npj drug discovery"
-    },
-    {
-      "id": "10.1038/s42003-026-10887-5",
-      "t": "Reverse bioengineering of the liver: developmental principles for next-generation liver-on-a-chip systems",
-      "d": "2026-09-16",
-      "url": "https://doi.org/10.1038/s42003-026-10887-5",
-      "author": "Ken-Ichiro Kamei",
-      "tags": ["纵向预测", "分割与重建"],
-      "head": [],
-      "ev": [],
-      "s": "nature",
-      "k": "journal",
-      "venue": "Communications biology"
-    },
-    {
-      "id": "10.1038/s41375-026-03126-7",
-      "t": "Clinical evaluation of AI-assisted quantitative marrow fibrosis assessment using Continuous Indexing of Fibrosis (CIF)",
-      "d": "2026-09-16",
-      "url": "https://doi.org/10.1038/s41375-026-03126-7",
-      "author": "Sharon Ruane et al.",
-      "tags": [],
-      "head": [],
-      "ev": [],
-      "s": "nature",
-      "k": "journal",
-      "venue": "Leukemia"
-    },
-    {
-      "id": "10.1038/s41586-026-11045-x",
-      "t": "Rapid patient-specific neural networks for X-ray to volume registration",
-      "d": "2026-09-16",
-      "url": "https://doi.org/10.1038/s41586-026-11045-x",
-      "author": "Vivek Gopalakrishnan et al.",
-      "tags": ["基础模型"],
-      "head": [],
-      "ev": [],
-      "s": "nature",
-      "k": "journal",
-      "venue": "Nature"
-    },
-    {
-      "id": "10.1038/s44401-026-00114-y",
-      "t": "A multi-site benchmarking framework for scalable extraction of geriatric care constructs from electronic health records",
-      "d": "2026-09-16",
-      "url": "https://doi.org/10.1038/s44401-026-00114-y",
-      "author": "Sunyang Fu et al.",
-      "tags": ["基础模型", "医学大模型"],
-      "head": [],
-      "ev": ["多中心", "基准评测或开放资源"],
-      "s": "nature",
-      "k": "journal",
-      "venue": "npj health systems"
-    },
-    {
-      "id": "10.1038/s41591-026-04662-6",
-      "t": "Sex-specific biological aging clocks across organs and omics",
-      "d": "2026-09-16",
-      "url": "https://doi.org/10.1038/s41591-026-04662-6",
-      "author": "",
-      "tags": ["纵向预测", "神经影像"],
-      "head": [],
       "ev": [],
       "s": "nature",
       "k": "journal",
@@ -23793,19 +23714,6 @@
       "s": "cell",
       "k": "journal",
       "venue": "Cell reports. Medicine"
-    },
-    {
-      "id": "10.1016/j.medj.2026.101297",
-      "t": "An adult proteomic signature associated with very low birth weight and chronic disease risk",
-      "d": "2026-09-16",
-      "url": "https://doi.org/10.1016/j.medj.2026.101297",
-      "author": "Cho-Yi Huang et al.",
-      "tags": [],
-      "head": [],
-      "ev": [],
-      "s": "cell",
-      "k": "journal",
-      "venue": "Med (New York, N.Y.)"
     },
     {
       "id": "10.1016/j.cell.2026.07.025",
@@ -30556,15 +30464,8 @@
       "evidence": "https://biomedicalimaging.org/2026/challenges/"
     }
   ],
-  "eventCheck": { "ok": true, "day": "2026-12-20" },
-  "addedIds": [
-    "10.1016/j.isci.2026.118420",
-    "10.1016/j.isci.2026.118480",
-    "10.1038/s41415-026-0088-7",
-    "10.1038/s41415-026-0339-7",
-    "10.1038/s41746-026-03521-5",
-    "10.1038/s41746-026-03741-9"
-  ],
+  "eventCheck": { "ok": true, "day": "2026-12-21" },
+  "addedIds": ["10.1038/s41746-026-03083-6"],
   "datasets": {
     "classic": [
       {
@@ -30930,6 +30831,26 @@
     ],
     "recent": [
       {
+        "name": "Decision-making under different sampling environments II",
+        "url": "https://openneuro.org/datasets/ds009251/versions/1.0.0",
+        "source": "OpenNeuro",
+        "access": "open",
+        "modality": ["MRI"],
+        "date": "2026-12-20",
+        "version": "1.0.0",
+        "dateKind": "version"
+      },
+      {
+        "name": "Decision-making under different sampling environments I",
+        "url": "https://openneuro.org/datasets/ds009248/versions/1.0.0",
+        "source": "OpenNeuro",
+        "access": "open",
+        "modality": ["MRI"],
+        "date": "2026-12-20",
+        "version": "1.0.0",
+        "dateKind": "version"
+      },
+      {
         "name": "Spatial navigation and mental simulation of familiar and novel routes",
         "url": "https://openneuro.org/datasets/ds009235/versions/1.0.1",
         "source": "OpenNeuro",
@@ -30990,6 +30911,46 @@
         "dateKind": "version"
       },
       {
+        "name": "[Exp 13] Beatriz PANIAGUA's Rat pup brain structures at post-natal day 14 (\"Duke Hi-Res MRI Experiment\")",
+        "url": "https://doi.org/10.15139/S3/12325",
+        "source": "Harvard Dataverse",
+        "access": "verify",
+        "modality": ["MRI"],
+        "date": "2026-12-16",
+        "version": "",
+        "dateKind": "publication"
+      },
+      {
+        "name": "[Exp 09] Matthew MCMURRAY's MRI Scan data analyzed by Beatriz PANIAGUA in 2012-13",
+        "url": "https://doi.org/10.15139/S3/12312",
+        "source": "Harvard Dataverse",
+        "access": "verify",
+        "modality": ["MRI"],
+        "date": "2026-12-16",
+        "version": "",
+        "dateKind": "publication"
+      },
+      {
+        "name": "[Exp 08] Matthew MCMURRAY's MRI Scan data analyzed by IPEK OGUZ in 2011-12",
+        "url": "https://doi.org/10.15139/S3/12311",
+        "source": "Harvard Dataverse",
+        "access": "verify",
+        "modality": ["MRI"],
+        "date": "2026-12-16",
+        "version": "",
+        "dateKind": "publication"
+      },
+      {
+        "name": "[16] MRI Structural Scans (data files, not images)",
+        "url": "https://doi.org/10.15139/S3/JJKV52",
+        "source": "Harvard Dataverse",
+        "access": "verify",
+        "modality": ["MRI"],
+        "date": "2026-12-16",
+        "version": "",
+        "dateKind": "publication"
+      },
+      {
         "name": "The University of California San Diego Longitudinal Vestibular Schwannoma Dataset (UCSD-VS-Longitudinal)",
         "url": "https://www.cancerimagingarchive.net/collection/ucsd-vs-longitudinal/",
         "source": "TCIA",
@@ -31028,6 +30989,36 @@
         "date": "2026-12-16",
         "version": "1.1.0",
         "dateKind": "version"
+      },
+      {
+        "name": "Data Management and Sharing Plan for: STTR: Scalable cGMP production of SV2A PET tracers using photoredox chemistry for applications in clinical trials and early AD diagnosis",
+        "url": "https://doi.org/10.15139/S3/OQFA6Y",
+        "source": "Harvard Dataverse",
+        "access": "verify",
+        "modality": ["PET"],
+        "date": "2026-12-16",
+        "version": "",
+        "dateKind": "publication"
+      },
+      {
+        "name": "Data Management and Sharing Plan for: Computational Neuroimaging MRI for Studying Early Brain Development with Autism",
+        "url": "https://doi.org/10.15139/S3/WAEJ8X",
+        "source": "Harvard Dataverse",
+        "access": "verify",
+        "modality": ["MRI"],
+        "date": "2026-12-16",
+        "version": "",
+        "dateKind": "publication"
+      },
+      {
+        "name": "Data Management and Sharing Plan for: AI-Powered MRI Quality Control and Artifact Correction for Multi-Site Studies",
+        "url": "https://doi.org/10.15139/S3/4ORCY6",
+        "source": "Harvard Dataverse",
+        "access": "verify",
+        "modality": ["MRI"],
+        "date": "2026-12-16",
+        "version": "",
+        "dateKind": "publication"
       },
       {
         "name": "ATR-MP2RAGE: complex MP2RAGE at 0.9 and 0.6 mm with several protocols",
@@ -32531,10 +32522,10 @@
       }
     ],
     "status": {
-      "PhysioNet": { "ok": true, "day": "2026-12-20" },
-      "Harvard Dataverse": { "ok": true, "day": "2026-12-20" },
-      "TCIA": { "ok": true, "day": "2026-12-20" },
-      "OpenNeuro": { "ok": true, "day": "2026-12-20" }
+      "PhysioNet": { "ok": true, "day": "2026-12-21" },
+      "Harvard Dataverse": { "ok": true, "day": "2026-12-21" },
+      "TCIA": { "ok": true, "day": "2026-12-21" },
+      "OpenNeuro": { "ok": true, "day": "2026-12-21" }
     }
   },
   "conferenceEvents": {
@@ -32707,7 +32698,7 @@
         "conf": "CVPR",
         "year": 2026,
         "kind": "workshop",
-        "checked": "2026-12-20",
+        "checked": "2026-12-21",
         "ok": true,
         "rows": [
           {
@@ -32796,7 +32787,7 @@
         "conf": "CVPR",
         "year": 2026,
         "kind": "challenge",
-        "checked": "2026-12-20",
+        "checked": "2026-12-21",
         "ok": true,
         "rows": []
       },
@@ -32968,7 +32959,7 @@
         "conf": "ECCV",
         "year": 2026,
         "kind": "workshop",
-        "checked": "2026-12-20",
+        "checked": "2026-12-21",
         "ok": true,
         "rows": [
           {
@@ -33057,7 +33048,7 @@
         "conf": "ECCV",
         "year": 2026,
         "kind": "challenge",
-        "checked": "2026-12-20",
+        "checked": "2026-12-21",
         "ok": true,
         "rows": []
       },
@@ -33261,7 +33252,7 @@
         "conf": "NeurIPS",
         "year": 2026,
         "kind": "workshop",
-        "checked": "2026-12-20",
+        "checked": "2026-12-21",
         "ok": true,
         "rows": [
           {
@@ -33300,7 +33291,7 @@
         "conf": "NeurIPS",
         "year": 2026,
         "kind": "challenge",
-        "checked": "2026-12-20",
+        "checked": "2026-12-21",
         "ok": true,
         "rows": []
       },
@@ -33362,7 +33353,7 @@
         "conf": "ICML",
         "year": 2026,
         "kind": "workshop",
-        "checked": "2026-12-20",
+        "checked": "2026-12-21",
         "ok": true,
         "rows": [
           {
@@ -33391,7 +33382,7 @@
         "conf": "ICML",
         "year": 2026,
         "kind": "challenge",
-        "checked": "2026-12-20",
+        "checked": "2026-12-21",
         "ok": true,
         "rows": []
       },
@@ -33483,7 +33474,7 @@
         "conf": "ICLR",
         "year": 2026,
         "kind": "workshop",
-        "checked": "2026-12-20",
+        "checked": "2026-12-21",
         "ok": true,
         "rows": [
           {
@@ -33522,7 +33513,7 @@
         "conf": "ICLR",
         "year": 2026,
         "kind": "challenge",
-        "checked": "2026-12-20",
+        "checked": "2026-12-21",
         "ok": true,
         "rows": []
       },
@@ -33608,7 +33599,7 @@
         "conf": "AAAI",
         "year": 2026,
         "kind": "workshop",
-        "checked": "2026-12-20",
+        "checked": "2026-12-21",
         "ok": true,
         "rows": [
           {
@@ -33677,7 +33668,7 @@
         "conf": "AAAI",
         "year": 2027,
         "kind": "workshop",
-        "checked": "2026-12-20",
+        "checked": "2026-12-21",
         "ok": true,
         "rows": [
           {
@@ -35732,7 +35723,7 @@
         "conf": "MICCAI",
         "year": 2026,
         "kind": "workshop",
-        "checked": "2026-12-20",
+        "checked": "2026-12-21",
         "ok": true,
         "rows": [
           {
@@ -36379,7 +36370,7 @@
         "conf": "MICCAI",
         "year": 2026,
         "kind": "challenge",
-        "checked": "2026-12-20",
+        "checked": "2026-12-21",
         "ok": true,
         "rows": [
           {
