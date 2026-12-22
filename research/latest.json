@@ -1,28 +1,28 @@
 {
-  "day": "2026-12-21",
-  "fetched": "2026-12-21T06:46:51+00:00",
+  "day": "2026-12-22",
+  "fetched": "2026-12-22T07:03:12+00:00",
   "coverage": {
-    "ryai": { "ok": true, "checked": "2026-12-21", "count": 16 },
-    "ecm": { "ok": true, "checked": "2026-12-21", "count": 5 },
-    "ldh": { "ok": true, "checked": "2026-12-21", "count": 13 },
-    "npj": { "ok": true, "checked": "2026-12-21", "count": 56 },
-    "nbme": { "ok": true, "checked": "2026-12-21", "count": 2 },
-    "nm": { "ok": true, "checked": "2026-12-21", "count": 8 },
-    "media": { "ok": true, "checked": "2026-12-21", "count": 7 },
-    "tmi": { "ok": true, "checked": "2026-12-21", "count": 9 },
-    "rad": { "ok": true, "checked": "2026-12-21", "count": 5 },
-    "cvpr": { "ok": true, "checked": "2026-12-21", "count": 88 },
-    "miccai": { "ok": true, "checked": "2026-12-21", "count": 664 },
-    "icml": { "ok": true, "checked": "2026-12-21", "count": 49 },
-    "iclr": { "ok": true, "checked": "2026-12-21", "count": 43 },
-    "neurips": { "ok": true, "checked": "2026-12-21", "count": 117 },
-    "iccv": { "ok": true, "checked": "2026-12-21", "count": 45 },
-    "reason": { "ok": true, "checked": "2026-12-21", "count": 7 },
-    "clinic": { "ok": true, "checked": "2026-12-21", "count": 19 },
-    "nature": { "ok": true, "checked": "2026-12-21", "count": 714 },
-    "science": { "ok": true, "checked": "2026-12-21", "count": 28 },
-    "cell": { "ok": true, "checked": "2026-12-21", "count": 87 },
-    "clinical": { "ok": true, "checked": "2026-12-21", "count": 423 }
+    "ryai": { "ok": true, "checked": "2026-12-22", "count": 16 },
+    "ecm": { "ok": true, "checked": "2026-12-22", "count": 5 },
+    "ldh": { "ok": true, "checked": "2026-12-22", "count": 13 },
+    "npj": { "ok": true, "checked": "2026-12-22", "count": 56 },
+    "nbme": { "ok": true, "checked": "2026-12-22", "count": 2 },
+    "nm": { "ok": true, "checked": "2026-12-22", "count": 8 },
+    "media": { "ok": true, "checked": "2026-12-22", "count": 7 },
+    "tmi": { "ok": true, "checked": "2026-12-22", "count": 9 },
+    "rad": { "ok": true, "checked": "2026-12-22", "count": 5 },
+    "cvpr": { "ok": true, "checked": "2026-12-22", "count": 88 },
+    "miccai": { "ok": true, "checked": "2026-12-22", "count": 664 },
+    "icml": { "ok": true, "checked": "2026-12-22", "count": 49 },
+    "iclr": { "ok": true, "checked": "2026-12-22", "count": 43 },
+    "neurips": { "ok": true, "checked": "2026-12-22", "count": 117 },
+    "iccv": { "ok": true, "checked": "2026-12-22", "count": 45 },
+    "reason": { "ok": true, "checked": "2026-12-22", "count": 7 },
+    "clinic": { "ok": true, "checked": "2026-12-22", "count": 19 },
+    "nature": { "ok": true, "checked": "2026-12-22", "count": 715 },
+    "science": { "ok": true, "checked": "2026-12-22", "count": 27 },
+    "cell": { "ok": true, "checked": "2026-12-22", "count": 87 },
+    "clinical": { "ok": true, "checked": "2026-12-22", "count": 428 }
   },
   "papers": [
     {
@@ -431,6 +431,18 @@
       "head": [],
       "ev": [],
       "s": "ldh",
+      "k": "journal"
+    },
+    {
+      "id": "10.1038/s41746-026-03271-4",
+      "t": "Clinician engagement modifies effectiveness of AI-enabled ECG screening",
+      "d": "2026-12-21",
+      "url": "https://doi.org/10.1038/s41746-026-03271-4",
+      "author": "Shucheng Chen",
+      "tags": ["心血管"],
+      "head": ["心血管"],
+      "ev": [],
+      "s": "npj",
       "k": "journal"
     },
     {
@@ -994,18 +1006,6 @@
       "tags": ["基础模型", "临床推理", "纵向预测", "医学大模型"],
       "head": [],
       "ev": [],
-      "s": "npj",
-      "k": "journal"
-    },
-    {
-      "id": "10.1038/s41746-026-03446-z",
-      "t": "Measurement fidelity and external validation of automated breast DCE-MRI segmentation",
-      "d": "2026-11-14",
-      "url": "https://doi.org/10.1038/s41746-026-03446-z",
-      "author": "Chunlei Tan et al.",
-      "tags": ["分割与重建"],
-      "head": ["分割与重建"],
-      "ev": ["外部验证"],
       "s": "npj",
       "k": "journal"
     },
@@ -20921,19 +20921,6 @@
       "venue": "Translational psychiatry"
     },
     {
-      "id": "10.1038/s41467-026-77887-1",
-      "t": "Ambient, real-time digitization and datafication of glass slide microscopy towards AI-at-the-microscope",
-      "d": "2026-09-17",
-      "url": "https://doi.org/10.1038/s41467-026-77887-1",
-      "author": "Cooper Maira et al.",
-      "tags": [],
-      "head": [],
-      "ev": [],
-      "s": "nature",
-      "k": "journal",
-      "venue": "Nature communications"
-    },
-    {
       "id": "10.1038/s41582-026-01276-x",
       "t": "Multi-organ imaging genetics: towards an integrated view of brain, body and brain diseases",
       "d": "2026-10-19",
@@ -22962,6 +22949,19 @@
       "venue": "British dental journal"
     },
     {
+      "id": "10.1038/s41467-026-77621-x",
+      "t": "The representational geometry of cognitive maps under cognitive control",
+      "d": "2026-11-10",
+      "url": "https://doi.org/10.1038/s41467-026-77621-x",
+      "author": "Seongmin A Park et al.",
+      "tags": ["神经影像"],
+      "head": [],
+      "ev": [],
+      "s": "nature",
+      "k": "journal",
+      "venue": "Nature communications"
+    },
+    {
       "id": "10.1126/sciadv.adu7334",
       "t": "Systematic high-throughput evaluation reveals FrCas9's superior specificity and efficiency for therapeutic genome editing",
       "d": "2025-03-26",
@@ -23059,19 +23059,6 @@
       "url": "https://doi.org/10.1126/science.aec6129",
       "author": "Qi Zhang et al.",
       "tags": ["基础模型", "临床推理", "多模态", "医学大模型"],
-      "head": [],
-      "ev": [],
-      "s": "science",
-      "k": "journal",
-      "venue": "Science"
-    },
-    {
-      "id": "10.1126/science.ady6372",
-      "t": "Multi-organelle signatures map cell-state diversity and metabolic adaptation in tissues",
-      "d": "2026-09-17",
-      "url": "https://doi.org/10.1126/science.ady6372",
-      "author": "Raghabendra Adhikari et al.",
-      "tags": ["分割与重建"],
       "head": [],
       "ev": [],
       "s": "science",
@@ -29798,6 +29785,71 @@
       "s": "clinical",
       "k": "journal",
       "venue": "The Lancet Digital Health"
+    },
+    {
+      "id": "10.1016/j.jacc.2026.11.007",
+      "t": "Explainable deep learning for pediatric 12-lead electrocardiograms: attributions align with clinical interpretation criteria",
+      "d": "2026-12-07",
+      "url": "https://doi.org/10.1016/j.jacc.2026.11.007",
+      "author": "A John et al.",
+      "tags": ["心血管"],
+      "head": ["心血管"],
+      "ev": [],
+      "s": "clinical",
+      "k": "journal",
+      "venue": "Journal of the American College of Cardiology"
+    },
+    {
+      "id": "10.1016/j.jacc.2026.11.066",
+      "t": "Artificial Intelligence Enabled Multidomain Echocardiography For Monitoring Disease Progression In Transthyretin Cardiac Amyloidosis",
+      "d": "2026-12-07",
+      "url": "https://doi.org/10.1016/j.jacc.2026.11.066",
+      "author": "A Sheikh et al.",
+      "tags": ["心血管", "纵向预测"],
+      "head": ["心血管", "纵向预测"],
+      "ev": [],
+      "s": "clinical",
+      "k": "journal",
+      "venue": "Journal of the American College of Cardiology"
+    },
+    {
+      "id": "10.1016/j.jacc.2026.11.072",
+      "t": "Use of Artificial Intelligence in the Electronic Health Record to Ascertain Outcomes, Estimate Treatment Effects, and Conduct 25-year Follow-up of the COURAGE Trial",
+      "d": "2026-12-07",
+      "url": "https://doi.org/10.1016/j.jacc.2026.11.072",
+      "author": "N Butala et al.",
+      "tags": [],
+      "head": [],
+      "ev": [],
+      "s": "clinical",
+      "k": "journal",
+      "venue": "Journal of the American College of Cardiology"
+    },
+    {
+      "id": "10.1016/j.jacc.2026.11.073",
+      "t": "Large language model-based adjudication of specific causes of death in cardiovascular clinical trials",
+      "d": "2026-12-07",
+      "url": "https://doi.org/10.1016/j.jacc.2026.11.073",
+      "author": "A Cruz-Solbes et al.",
+      "tags": ["心血管", "基础模型", "医学大模型"],
+      "head": ["心血管", "基础模型", "医学大模型"],
+      "ev": [],
+      "s": "clinical",
+      "k": "journal",
+      "venue": "Journal of the American College of Cardiology"
+    },
+    {
+      "id": "10.1056/aioa2600228",
+      "t": "Deep Learning-Based Automated Echocardiographic Measurements in Pediatric and Congenital Heart Disease",
+      "d": "2026-12-21",
+      "url": "https://doi.org/10.1056/aioa2600228",
+      "author": "Platon Lukyanenko et al.",
+      "tags": ["心血管"],
+      "head": ["心血管"],
+      "ev": [],
+      "s": "clinical",
+      "k": "journal",
+      "venue": "NEJM AI"
     }
   ],
   "sources": [
@@ -30464,8 +30516,16 @@
       "evidence": "https://biomedicalimaging.org/2026/challenges/"
     }
   ],
-  "eventCheck": { "ok": true, "day": "2026-12-21" },
-  "addedIds": ["10.1038/s41746-026-03083-6"],
+  "eventCheck": { "ok": true, "day": "2026-12-22" },
+  "addedIds": [
+    "10.1016/j.jacc.2026.11.007",
+    "10.1016/j.jacc.2026.11.066",
+    "10.1016/j.jacc.2026.11.072",
+    "10.1016/j.jacc.2026.11.073",
+    "10.1038/s41467-026-77621-x",
+    "10.1038/s41746-026-03271-4",
+    "10.1056/aioa2600228"
+  ],
   "datasets": {
     "classic": [
       {
@@ -30830,6 +30890,26 @@
       }
     ],
     "recent": [
+      {
+        "name": "Uncertainty and exploration: two-armed bandit fMRI",
+        "url": "https://openneuro.org/datasets/ds009220/versions/1.0.0",
+        "source": "OpenNeuro",
+        "access": "open",
+        "modality": ["MRI"],
+        "date": "2026-12-21",
+        "version": "1.0.0",
+        "dateKind": "version"
+      },
+      {
+        "name": "Context learning: causal structure learning fMRI",
+        "url": "https://openneuro.org/datasets/ds009231/versions/1.0.0",
+        "source": "OpenNeuro",
+        "access": "open",
+        "modality": ["MRI"],
+        "date": "2026-12-21",
+        "version": "1.0.0",
+        "dateKind": "version"
+      },
       {
         "name": "Decision-making under different sampling environments II",
         "url": "https://openneuro.org/datasets/ds009251/versions/1.0.0",
@@ -32522,10 +32602,10 @@
       }
     ],
     "status": {
-      "PhysioNet": { "ok": true, "day": "2026-12-21" },
-      "Harvard Dataverse": { "ok": true, "day": "2026-12-21" },
-      "TCIA": { "ok": true, "day": "2026-12-21" },
-      "OpenNeuro": { "ok": true, "day": "2026-12-21" }
+      "PhysioNet": { "ok": true, "day": "2026-12-22" },
+      "Harvard Dataverse": { "ok": true, "day": "2026-12-22" },
+      "TCIA": { "ok": true, "day": "2026-12-22" },
+      "OpenNeuro": { "ok": true, "day": "2026-12-22" }
     }
   },
   "conferenceEvents": {
@@ -32698,7 +32778,7 @@
         "conf": "CVPR",
         "year": 2026,
         "kind": "workshop",
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "ok": true,
         "rows": [
           {
@@ -32787,7 +32867,7 @@
         "conf": "CVPR",
         "year": 2026,
         "kind": "challenge",
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "ok": true,
         "rows": []
       },
@@ -32959,7 +33039,7 @@
         "conf": "ECCV",
         "year": 2026,
         "kind": "workshop",
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "ok": true,
         "rows": [
           {
@@ -33048,7 +33128,7 @@
         "conf": "ECCV",
         "year": 2026,
         "kind": "challenge",
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "ok": true,
         "rows": []
       },
@@ -33252,7 +33332,7 @@
         "conf": "NeurIPS",
         "year": 2026,
         "kind": "workshop",
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "ok": true,
         "rows": [
           {
@@ -33291,7 +33371,7 @@
         "conf": "NeurIPS",
         "year": 2026,
         "kind": "challenge",
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "ok": true,
         "rows": []
       },
@@ -33353,7 +33433,7 @@
         "conf": "ICML",
         "year": 2026,
         "kind": "workshop",
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "ok": true,
         "rows": [
           {
@@ -33382,7 +33462,7 @@
         "conf": "ICML",
         "year": 2026,
         "kind": "challenge",
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "ok": true,
         "rows": []
       },
@@ -33474,7 +33554,7 @@
         "conf": "ICLR",
         "year": 2026,
         "kind": "workshop",
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "ok": true,
         "rows": [
           {
@@ -33513,7 +33593,7 @@
         "conf": "ICLR",
         "year": 2026,
         "kind": "challenge",
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "ok": true,
         "rows": []
       },
@@ -33599,7 +33679,7 @@
         "conf": "AAAI",
         "year": 2026,
         "kind": "workshop",
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "ok": true,
         "rows": [
           {
@@ -33668,7 +33748,7 @@
         "conf": "AAAI",
         "year": 2027,
         "kind": "workshop",
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "ok": true,
         "rows": [
           {
@@ -35723,7 +35803,7 @@
         "conf": "MICCAI",
         "year": 2026,
         "kind": "workshop",
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "ok": true,
         "rows": [
           {
@@ -36370,7 +36450,7 @@
         "conf": "MICCAI",
         "year": 2026,
         "kind": "challenge",
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "ok": true,
         "rows": [
           {
