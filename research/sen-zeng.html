@@ -2501,6 +2501,31 @@
           display: none;
         }
       }
+
+      #profile-address {
+        resize: none;
+        overflow-wrap: anywhere;
+        word-break: break-all;
+      }
+      #save-card {
+        display: inline-block;
+        line-height: 1.4;
+        font-size: 0.9375rem;
+        margin-top: 16px;
+        color: #ffdbb8;
+        text-underline-offset: 4px;
+      }
+      #save-card:hover {
+        color: white;
+      }
+      @media (max-height: 610px) {
+        #profile-code {
+          width: min(156px, 40vh);
+        }
+        #page-sharing {
+          padding-block: 8px 18px;
+        }
+      }
     </style></head
   ><body
     ><a class="skip" href="#research">Skip to research</a>
@@ -2936,11 +2961,12 @@
       </div>
       <img width="210" height="210" id="profile-code" alt="QR code for Sen Zeng’s homepage" />
       <p id="scan-hint">Scan to open Sen Zeng’s academic homepage.</p>
-      <input id="profile-address" type="url" readonly aria-label="Homepage link" spellcheck="false" dir="ltr" />
+      <textarea id="profile-address" rows="2" readonly aria-label="Homepage link" spellcheck="false" dir="ltr"></textarea>
       <div class="share-actions"
         ><button type="button" id="copy-profile" autofocus>Copy link</button><button type="button" id="share-device" hidden>Share</button></div
       >
       <output id="link-status" aria-live="polite"></output>
+      <a id="save-card" download="Sen-Zeng.jpg" href="sen-zeng-card.jpg">Save QR contact card</a>
     </dialog>
     <dialog id="imaging" aria-labelledby="view-title">
       <div class="gallery-top"
@@ -3169,6 +3195,7 @@
     <script>
       const profileLanguage = (() => {
         const translations = {
+          "Save QR contact card": "保存二维码名片",
           "Share this page": "分享主页",
           "Close sharing options": "关闭分享窗口",
           "QR code for Sen Zeng’s homepage": "曾森学术主页二维码",
@@ -4984,12 +5011,15 @@
         const prepare = () => {
           const item = isZh() ? codes.zh : codes.en;
           urlField.value = item.url;
+          modal.querySelector("#save-card").href = isZh() ? "sen-zeng-card-zh.jpg" : "sen-zeng-card.jpg";
           modal.querySelector("#profile-code").src = item.image;
           result.textContent = "";
+          urlField.style.height = "auto";
+          urlField.style.height = urlField.scrollHeight + 2 + "px";
         };
         opener.addEventListener("click", () => {
-          prepare();
           modal.showModal();
+          prepare();
         });
         modal.querySelector(".share-close").addEventListener("click", () => modal.close());
         modal.addEventListener("click", (e) => {
