@@ -2533,6 +2533,245 @@
           padding-block: 8px 18px;
         }
       }
+      /* Professional experience and service */
+      .head nav {
+        gap: clamp(15px, 2vw, 32px);
+      }
+      @media (min-width: 801px) and (max-width: 940px) {
+        .head {
+          gap: 10px;
+        }
+        .head nav {
+          gap: 14px;
+        }
+        .head nav a {
+          font-size: 13px;
+        }
+        .brand .hku-lockup {
+          width: 182px;
+        }
+      }
+      @media (max-width: 800px) {
+        .head nav {
+          gap: 6px;
+        }
+      }
+      @media (max-width: 400px) {
+        .head nav {
+          gap: 3px;
+        }
+      }
+      .career-jump {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px clamp(15px, 2.2vw, 32px);
+      }
+      .career-jump a {
+        display: inline-flex;
+        gap: 7px;
+        align-items: center;
+        text-decoration: none;
+      }
+      .career-jump a:is(:hover, :focus-visible) {
+        color: var(--ink);
+        text-decoration: underline;
+      }
+      .career-jump a::after {
+        content: "";
+        width: 6px;
+        height: 6px;
+        transform: rotate(45deg);
+        border: solid currentColor;
+        border-width: 0 1px 1px 0;
+        margin-top: -4px;
+      }
+      #experience .sect-head {
+        flex-wrap: wrap;
+      }
+      .career-list,
+      .review-list {
+        padding: 0;
+        list-style: none;
+        margin: 0;
+      }
+      .career-list li {
+        display: grid;
+        grid-template-columns: minmax(145px, 0.64fr) minmax(0, 1fr) minmax(0, 1.85fr);
+        gap: clamp(20px, 3vw, 52px);
+        padding: 23px 0;
+        border-top: 1px solid var(--line);
+        break-inside: avoid;
+        align-items: baseline;
+      }
+      .career-list li:last-child {
+        padding-bottom: 0;
+      }
+      .career-date {
+        font: 13px/1.6 var(--mono);
+        font-variant-numeric: tabular-nums;
+        color: #47625e;
+      }
+      .career-list h3,
+      .pastime h3 {
+        font: 500 clamp(18px, 1.47vw, 23px)/1.32 var(--sans);
+        letter-spacing: -0.024em;
+      }
+      .career-role {
+        display: block;
+        margin-top: 5px;
+        font-size: 14px;
+        line-height: 1.5;
+        color: #34615c;
+      }
+      .career-list p,
+      .pastime p {
+        font-size: clamp(15px, 1.08vw, 17px);
+        line-height: 1.65;
+        color: var(--muted);
+      }
+      .profile-extras {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: clamp(45px, 6.4vw, 100px);
+      }
+      .profile-extras h2 {
+        font-size: clamp(38px, 3.5vw, 56px);
+        margin-bottom: 28px;
+      }
+      .profile-extras section {
+        min-width: 0;
+      }
+      .review-title {
+        font: 500 16px/1.45 var(--sans);
+        color: #315952;
+        margin: 0 0 10px;
+      }
+      .review-list li {
+        display: grid;
+        grid-template-columns: 72px 1fr auto;
+        gap: 13px;
+        align-items: baseline;
+        padding: 13px 0;
+        border-top: 1px solid var(--line);
+        font-size: 14px;
+        line-height: 1.5;
+        color: var(--muted);
+        break-inside: avoid;
+      }
+      .review-list strong {
+        font: 600 16px/1.5 var(--sans);
+        color: var(--ink);
+      }
+      .review-list time {
+        font: 13px/1.55 var(--mono);
+        color: #355b55;
+      }
+      .pastime {
+        display: grid;
+        grid-template-columns: 62px minmax(0, 1fr);
+        gap: 19px;
+        padding-top: 19px;
+        border-top: 1px solid var(--line);
+        break-inside: avoid;
+      }
+      .pastime + .pastime {
+        margin-top: 22px;
+      }
+      .pastime p {
+        margin-top: 6px;
+      }
+      .pastime svg {
+        width: 100%;
+        max-width: 64px;
+        color: #23675f;
+        margin-top: 2px;
+      }
+      html:lang(zh) .career-list h3,
+      html:lang(zh) .pastime h3 {
+        letter-spacing: 0;
+        line-height: 1.5;
+      }
+      html:lang(zh) .career-list p,
+      html:lang(zh) .pastime p {
+        line-height: 1.8;
+      }
+      @media (max-width: 950px) {
+        .career-list li {
+          grid-template-columns: minmax(151px, 0.42fr) minmax(0, 1fr);
+          gap: 8px 20px;
+        }
+        .career-list p {
+          grid-column: 2;
+        }
+        .profile-extras {
+          gap: 30px;
+        }
+        .pastime {
+          grid-template-columns: 44px 1fr;
+          gap: 13px;
+        }
+        .review-list li {
+          grid-template-columns: 65px 1fr auto;
+          gap: 9px;
+        }
+      }
+      @media (max-width: 800px) {
+        .profile-extras {
+          grid-template-columns: 1fr;
+          gap: 38px;
+        }
+        .profile-extras h2 {
+          margin-bottom: 21px;
+        }
+        .review-list li {
+          grid-template-columns: 72px 1fr auto;
+          gap: 14px;
+        }
+      }
+      @media (max-width: 620px) {
+        .career-list li {
+          grid-template-columns: 1fr;
+          gap: 7px;
+          padding-block: 19px;
+        }
+        .career-list p {
+          grid-column: 1;
+        }
+        .career-date {
+          font-size: 12px;
+        }
+        .career-role {
+          margin-top: 3px;
+        }
+        .career-jump a {
+          font-size: 13px;
+        }
+        .review-list li {
+          grid-template-columns: 1fr auto;
+          gap: 3px 12px;
+          padding: 11px 0;
+        }
+        .review-list li span {
+          grid-row: 2;
+          grid-column: 1/-1;
+        }
+        .pastime {
+          grid-template-columns: 40px 1fr;
+          padding-top: 15px;
+        }
+        .pastime + .pastime {
+          margin-top: 17px;
+        }
+      }
+      @media print {
+        .career-jump {
+          display: none;
+        }
+        .profile-extras h2,
+        #experience h2 {
+          break-after: avoid;
+        }
+      }
     </style></head
   ><body
     ><a class="skip" href="#research">Skip to research</a>
@@ -2548,7 +2787,7 @@
               width="208"
               height="40" /></a
           ><nav aria-label="Main navigation"
-            ><a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a
+            ><a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#experience">Experience</a
             ><a class="nav-contact" href="mailto:zengsen26@connect.hku.hk">Contact <i class="ext" aria-hidden="true"></i></a></nav
           ><div class="language-switcher" role="group" aria-label="Page language" hidden
             ><button type="button" lang="en" data-lang="en" aria-pressed="true">English</button
@@ -2948,6 +3187,104 @@
           ></details
         ></section
       >
+      <section class="sect" id="experience" aria-labelledby="experience-heading">
+        <div class="sect-head"
+          ><h2 id="experience-heading">Research and industry experience</h2>
+          <div class="career-jump"><a href="#service">Academic service</a><a href="#interests">Beyond research</a></div></div
+        >
+        <ol class="career-list"
+          ><li
+            ><span class="career-date">Apr – Jul 2026</span
+            ><div><h3>Wisonic</h3><span class="career-role">Image Algorithm Engineer · Data Intelligence, Shenzhen</span></div
+            ><p
+              >I built a workflow for clinicians to review breast lesion outlines generated by SAM-Med2D. I also designed a method to classify lesions
+              using ultrasound, Doppler, elastography and clinical reports.</p
+            ></li
+          ><li
+            ><span class="career-date">Jan – Mar 2026</span
+            ><div><h3>ByteDance</h3><span class="career-role">Project Member · Research Agent and LLM Evaluation</span></div
+            ><p
+              >I turned research questions from AI papers into tasks for evaluating research agents. I built tools to score results automatically and
+              trace each step of an agent’s work.</p
+            ></li
+          ><li
+            ><span class="career-date">Sep – Dec 2025</span
+            ><div
+              ><h3>The University of Hong Kong</h3
+              ><span class="career-role">Research Assistant · Medical Imaging and Signal Processing Laboratory</span></div
+            ><p
+              >I built a pipeline for simultaneous EEG and fMRI recordings. It aligns the two signals, removes MRI artifacts from EEG and tracks
+              changes in brain activity over time.</p
+            ></li
+          ><li
+            ><span class="career-date">Oct 2023 – Jul 2025</span
+            ><div
+              ><h3>Lishui Hospital, Zhejiang University</h3
+              ><span class="career-role">Research Intern · Lishui Institute, Hangzhou Dianzi University</span></div
+            ><p
+              >I worked with clinicians to build imaging datasets for cerebral small vessel disease and breast cancer. We developed models for
+              cognitive assessment, breast tumor segmentation and molecular subtype prediction.</p
+            ></li
+          ></ol
+        >
+      </section>
+      <div class="sect profile-extras">
+        <section id="service" aria-labelledby="service-heading">
+          <h2 id="service-heading">Academic service</h2>
+          <h3 class="review-title">Conference reviewer</h3>
+          <ul class="review-list"
+            ><li
+              ><strong>ICASSP</strong><span>IEEE International Conference on Acoustics, Speech and Signal Processing</span
+              ><time datetime="2027">2027</time></li
+            ><li><strong>IJCNN</strong><span>International Joint Conference on Neural Networks</span><time datetime="2027">2027</time></li
+            ><li><strong>ISBI</strong><span>IEEE International Symposium on Biomedical Imaging</span><time datetime="2026">2026</time></li
+            ><li><strong>ICME</strong><span>IEEE International Conference on Multimedia and Expo</span><time datetime="2026">2026</time></li></ul
+          ></section
+        >
+        <section id="interests" aria-labelledby="interests-heading">
+          <h2 id="interests-heading">Beyond research</h2>
+          <article class="pastime"
+            ><svg
+              viewBox="0 0 64 54"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.65"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <path d="M17 12 49 38M47 12 15 38" />
+              <path d="M21 15 14 14 5 6 10 1 19 9Z M43 15 50 14 59 6 54 1 45 9Z" fill="#f7dcc4" stroke="#984b31" />
+              <path d="M5 28Q22 31 59 28L52 36H12Z" fill="#d6e8e1" />
+              <path d="M2 43Q7 39 12 43T22 43T32 43T42 43T52 43T62 43 M12 50Q17 46 22 50T32 50T42 50T52 50" /></svg
+            ><div
+              ><h3>Rowing</h3
+              ><p
+                >In 2024, I rowed for Tsinghua University when our team won the Shenzhen X9 Rowing League season title. I also won a title at the
+                Bosten Lake Masters Regatta in Xinjiang that year.</p
+              ></div
+            ></article
+          >
+          <article class="pastime"
+            ><svg
+              viewBox="0 0 64 54"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.65"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <path d="M9 14H21L25 7H39L43 14H55Q60 14 60 19V43Q60 48 55 48H9Q4 48 4 43V19Q4 14 9 14Z" />
+              <path d="M11 14V10H17V14M4 23H20M44 23H60M27 12H37" />
+              <circle cx="32" cy="30" r="14" fill="#d6e8e1" />
+              <circle cx="32" cy="30" r="9" fill="#f7f6f1" />
+              <path d="M27 30A5 5 0 0 1 32 25" stroke="#984b31" />
+              <circle cx="51" cy="19" r="1.5" fill="#d68353" stroke="none" /></svg
+            ><div><h3>Photography</h3><p>I signed with Visual China Group as a photographer in 2023.</p></div></article
+          >
+        </section></div
+      >
       <details class="references"
         ><summary>Imaging sources and licenses</summary>
         <p>The two teaching clips come from different studies. The ECG is simulated. The coronary tree is an animated anatomical illustration.</p>
@@ -3226,6 +3563,39 @@
     <script>
       const profileLanguage = (() => {
         const translations = {
+          Experience: "经历",
+          "Academic service": "学术服务",
+          "Beyond research": "兴趣爱好",
+          "Apr – Jul 2026": "2026 年 4–7 月",
+          Wisonic: "华声医疗科技",
+          "Image Algorithm Engineer · Data Intelligence, Shenzhen": "图像算法工程师 · 深圳总部数据智能部",
+          "I built a workflow for clinicians to review breast lesion outlines generated by SAM-Med2D. I also designed a method to classify lesions using ultrasound, Doppler, elastography and clinical reports.":
+            "我用 SAM-Med2D 分割乳腺超声图像中的病灶，由医生核验并反馈标注结果。我还设计了结合常规超声、血流图、弹性成像与临床报告的乳腺肿块良恶性分类方案。",
+          "Jan – Mar 2026": "2026 年 1–3 月",
+          ByteDance: "字节跳动",
+          "Project Member · Research Agent and LLM Evaluation": "科研智能体与大语言模型评测 · 项目成员",
+          "I turned research questions from AI papers into tasks for evaluating research agents. I built tools to score results automatically and trace each step of an agent’s work.":
+            "我将 AI 论文中的研究问题转化为可执行的评测任务，搭建自动评分工具，记录科研智能体的操作过程，以便追溯结果和分析失败原因。",
+          "Sep – Dec 2025": "2025 年 9–12 月",
+          "Research Assistant · Medical Imaging and Signal Processing Laboratory": "科研助理 · 医学成像与信号处理实验室",
+          "I built a pipeline for simultaneous EEG and fMRI recordings. It aligns the two signals, removes MRI artifacts from EEG and tracks changes in brain activity over time.":
+            "我为同步采集的 EEG 与 fMRI 数据开发了预处理流程，完成时间对齐，去除脑电信号中的磁共振伪影，并提取随时间变化的脑电特征。",
+          "Oct 2023 – Jul 2025": "2023 年 10 月至 2025 年 7 月",
+          "Lishui Hospital, Zhejiang University": "浙江大学丽水医院",
+          "Research Intern · Lishui Institute, Hangzhou Dianzi University": "算法研究实习生 · 杭州电子科技大学丽水研究院",
+          "I worked with clinicians to build imaging datasets for cerebral small vessel disease and breast cancer. We developed models for cognitive assessment, breast tumor segmentation and molecular subtype prediction.":
+            "我与临床医生合作，建立脑小血管病神经影像数据库和多中心乳腺癌动态增强 MRI 数据集，开发认知功能评估、乳腺肿瘤分割及分子分型预测模型。",
+          "IEEE International Conference on Acoustics, Speech and Signal Processing": "IEEE 国际声学、语音与信号处理会议",
+          "International Joint Conference on Neural Networks": "国际神经网络联合会议",
+          "IEEE International Symposium on Biomedical Imaging": "IEEE 国际生物医学成像研讨会",
+          "IEEE International Conference on Multimedia and Expo": "IEEE 国际多媒体会议与博览会",
+          "In 2024, I rowed for Tsinghua University when our team won the Shenzhen X9 Rowing League season title. I also won a title at the Bosten Lake Masters Regatta in Xinjiang that year.":
+            "2024 年，我随清华大学赛艇队获得深圳 X9 赛艇联赛年度积分总冠军。同年，我还获得了新疆博斯腾湖赛艇大师赛冠军。",
+          "I signed with Visual China Group as a photographer in 2023.": "2023 年，我成为视觉中国签约摄影师。",
+          "Research and industry experience": "实习与科研经历",
+          "Conference reviewer": "会议审稿人",
+          Rowing: "赛艇",
+          Photography: "摄影",
           "Save QR contact card": "保存二维码名片",
           "Share this page": "分享主页",
           "Close sharing options": "关闭分享窗口",
@@ -3428,7 +3798,7 @@
         }
         const title = document.title;
         const scholars = [...document.querySelectorAll('a[href^="https://scholar.google.com/citations"]')];
-        const sections = [...document.querySelectorAll("section[id], article.paper, .topic")];
+        const sections = [...document.querySelectorAll("section[id], article.paper, .topic, .career-list li, .pastime")];
         function readingAnchor() {
           if (window.scrollY < 30) return null;
           // Prefer the most specific visible reading block intersecting the top of the viewport.
