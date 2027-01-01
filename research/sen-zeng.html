@@ -463,17 +463,19 @@
         line-height: 1.7;
       }
       #publications {
-        --link-red: #aa3825;
+        --pub-accent: #23675f;
         --byline-color: #374e50;
       }
       #publications .sect-head a {
+        color: var(--pub-accent);
         font-size: 16px;
+        font-weight: 550;
       }
       #publications .pub-group {
         margin: 32px 0 0;
         padding-bottom: 10px;
         border-bottom: 1px solid #9aaea8;
-        font: 600 clamp(21px, 1.65vw, 25px)/1.35 var(--sans);
+        font: 650 clamp(21px, 1.65vw, 25px)/1.35 var(--sans);
         letter-spacing: -0.02em;
       }
       #publications .paper {
@@ -529,9 +531,9 @@
         }
       }
       #publications .paper h4 {
-        color: var(--link-red);
+        color: var(--ink);
         text-align: left;
-        font: 700 clamp(18px, 1.46vw, 21px)/1.34 var(--sans);
+        font: 650 clamp(18px, 1.46vw, 21px)/1.34 var(--sans);
         letter-spacing: -0.012em;
         margin: 0;
       }
@@ -539,9 +541,17 @@
       #publications .pub-links a {
         text-decoration: none;
       }
-      #publications h4 a:hover,
-      #publications .pub-links a:hover {
+      #publications h4 a:is(:hover, :focus-visible) {
+        color: var(--pub-accent);
         text-decoration: underline;
+        text-decoration-thickness: 1px;
+      }
+      #publications :is(.pub-links, .paper-note, .sect-head) a:is(:hover, :focus-visible) {
+        color: var(--ink);
+        text-decoration: underline;
+      }
+      #publications :is(a, button):focus-visible {
+        outline-color: var(--pub-accent);
       }
       #publications .byline {
         color: var(--byline-color);
@@ -558,7 +568,7 @@
         flex-wrap: wrap;
         align-items: baseline;
         gap: 3px 0.62em;
-        color: var(--ink);
+        color: var(--muted);
         font: 500 clamp(16px, 1.27vw, 18px)/1.5 var(--sans);
       }
       #publications .meta .venue {
@@ -569,8 +579,8 @@
         color: #175e58;
       }
       #publications .pub-links {
-        color: var(--link-red);
-        font-weight: 550;
+        color: var(--pub-accent);
+        font-weight: 600;
         white-space: nowrap;
       }
       #publications .paper-note {
@@ -579,7 +589,9 @@
         color: var(--byline-color);
       }
       #publications .paper-note a {
-        color: var(--link-red);
+        color: var(--pub-accent);
+        font-weight: 550;
+        text-decoration-thickness: 1px;
       }
       #publication-figure {
         width: min(1380px, 95vw);
